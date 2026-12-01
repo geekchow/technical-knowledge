@@ -16,6 +16,7 @@ iOS and Android build, packaging, CloudKit and App Store review.
 **iOS**
 
 - [UIKit View Preview（AI Insight）](ios/2026-05-03-AI-Insight-UIKit-View-Preview.md)
+- [Swift Combine: Publishers, Subscribers and Operators](ios/combine-framework.en.md)
 - [CloudKit multi-device synchronization](ios/CloudKit-multi-device-synchronization.md)
 - [CloudKit Schema Deploy UI](ios/CloudKit-Schema-Deploy-UI.md)
 - [iOS certificate and provisioning profile planning](ios/iOS-certificate-and-provisioning-profile-planning.md)

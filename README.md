@@ -14,7 +14,7 @@ article that references them.
 | [Cloud](./cloud/) | AWS services — EKS, networking, DynamoDB, Lambda, IAM/KMS, CloudHSM — 15 articles |
 | [DevOps](./devops/) | CI/CD, Jenkins, Kubernetes, DNS, Linux, shell, observability — 59 articles |
 | [Languages](./languages/) | Java, Python, JavaScript and programming paradigms — 36 articles |
-| [Mobile](./mobile/) | iOS and Android build, packaging, CloudKit and App Store review — 17 articles |
+| [Mobile](./mobile/) | iOS and Android build, packaging, CloudKit and App Store review — 18 articles |
 | [Web](./web/) | Front-end frameworks and markup — 3 articles |
 | [Data & ML](./data-ml/) | Data preparation, notebooks, deep learning, local LLMs — 19 articles |
 | [Security](./security/) | TLS/HTTPS, authentication, mobile app hardening — 10 articles |
@@ -413,6 +413,7 @@ _iOS and Android build, packaging and architecture_
 **iOS**
 
 - [UIKit View Preview（AI Insight）](mobile/ios/2026-05-03-AI-Insight-UIKit-View-Preview.md)
+- [Swift Combine: Publishers, Subscribers and Operators](mobile/ios/combine-framework.en.md)
 - [CloudKit multi-device synchronization](mobile/ios/CloudKit-multi-device-synchronization.md)
 - [CloudKit Schema Deploy UI](mobile/ios/CloudKit-Schema-Deploy-UI.md)
 - [iOS certificate and provisioning profile planning](mobile/ios/iOS-certificate-and-provisioning-profile-planning.md)
