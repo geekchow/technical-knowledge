@@ -33,6 +33,7 @@ Java, Python, JavaScript and programming paradigms.
 - [Bun：把 JavaScript 工具链压缩成一个二进制](javascript/bun-runtime-and-toolkit.zh.md)
 - [Reactive Programming with RxJS: Async as a Stream You Can Operate On](javascript/reactive-programming.en.md)
 - [RxJS 响应式编程：把异步当成一条可以操作的流](javascript/reactive-programming.zh.md)
+- [How RxJS Does Reactive Programming: Observables Under the Hood](javascript/rxjs-under-the-hood.en.md)
 
 **Paradigms**
 
