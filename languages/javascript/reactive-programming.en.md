@@ -163,6 +163,20 @@ ngOnDestroy() {
 
 `takeUntil` **must come last in `pipe()`**. Placed in the middle, operators after it — particularly stream-creating ones like `switchMap` — can still spawn live subscriptions.
 
+Since Angular 16 there is a shorter route: `takeUntilDestroyed()` from `@angular/core/rxjs-interop` hooks straight into the component's destroy event, so the hand-written `destroy$` and `ngOnDestroy` go away:
+
+```ts
+private destroyRef = inject(DestroyRef);
+
+ngOnInit() {
+  interval(1000)
+    .pipe(takeUntilDestroyed(this.destroyRef))   // still the last operator
+    .subscribe({ next: v => console.log(v) });
+}
+```
+
+Called inside an injection context (a constructor or field initializer), it needs no argument: plain `takeUntilDestroyed()`.
+
 In Angular, prefer the `async` pipe in templates; it subscribes and unsubscribes for you, more reliably than hand-written teardown.
 
 ---
@@ -203,6 +217,8 @@ const last = await lastValueFrom(user$);    // wait for complete, take the last
 ## 8. Putting It Together: A Search Box
 
 This is the best single argument for RxJS. **The Promise equivalent requires hand-managed timers, cancellation flags and race bookkeeping — roughly three times the code:**
+
+> The snippet assumes it lives in an Angular component like the one in section 6: `this.destroy$` is the `private destroy$ = new Subject<void>()` declared there and fired in `ngOnDestroy`, and `this.render` is the component's own render method.
 
 ```ts
 fromEvent(searchInput, 'input').pipe(

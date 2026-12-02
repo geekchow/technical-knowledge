@@ -173,6 +173,20 @@ ngOnDestroy() {
 
 注意 `takeUntil` **必须放在 `pipe()` 的最后**。放在中间的话，它后面的操作符（尤其是 `switchMap` 这类会创建新内层流的）仍然可能继续产生订阅。
 
+Angular 16 起有更省事的写法：`@angular/core/rxjs-interop` 提供的 `takeUntilDestroyed()` 直接挂到组件的销毁事件上，不用再手写 `destroy$` 和 `ngOnDestroy`：
+
+```ts
+private destroyRef = inject(DestroyRef);
+
+ngOnInit() {
+  interval(1000)
+    .pipe(takeUntilDestroyed(this.destroyRef))   // 同样放在 pipe 的最后
+    .subscribe({ next: v => console.log(v) });
+}
+```
+
+在构造函数或字段初始化等注入上下文（injection context）里调用时，可以省略参数，直接写 `takeUntilDestroyed()`。
+
 在 Angular 里，模板中优先用 `async` 管道——它会自动订阅和退订，比手写可靠。
 
 ---
@@ -213,6 +227,8 @@ const last = await lastValueFrom(user$);    // 等 complete，取最后一个值
 ## 八、实战：一个搜索框
 
 把上面所有东西串起来。这段代码是 RxJS 价值的最好证明——**用 Promise 实现同样的行为需要手动管理定时器、取消标志和竞态判断，大约三倍的代码量**：
+
+> 这段代码假定写在第六节那样的 Angular 组件类里：`this.destroy$` 就是第六节声明的 `private destroy$ = new Subject<void>()`，在 `ngOnDestroy` 里发值来结束整条流；`this.render` 是组件自己的渲染方法。
 
 ```ts
 fromEvent(searchInput, 'input').pipe(
