@@ -3,7 +3,7 @@
 [← 返回总索引](./README.md)
 
 > 本页由 `scripts/gen-latest.py` 生成，请勿手工编辑。
-> 生成时间：2026-12-02（HEAD `63382f3`）
+> 生成时间：2026-12-02（HEAD `efce2cd`）
 > 📢 = 已发布到 CSDN（共 57 篇），链接指向线上文章。
 
 ## 最近改动 / Recently added or updated
@@ -13,6 +13,7 @@
 
 | 日期 | | 文档 | 分类 | CSDN |
 |---|---|---|---|---|
+| 2026-12-02 | `NEW` | [Swift Combine vs RxJS: One Idea, Two Runtimes](languages/paradigms/combine-vs-rxjs.en.md) | Languages / paradigms |  |
 | 2026-12-02 | `NEW` | [How RxJS Does Reactive Programming: Observables Under the Hood](languages/javascript/rxjs-under-the-hood.en.md) | Languages / javascript |  |
 | 2026-12-01 | `NEW` | [Swift Combine: Publishers, Subscribers and Operators](mobile/ios/combine-framework.en.md) | Mobile / ios |  |
 | 2026-11-24 | `NEW` | [Best Practices for Claude Code: Guide the Model, Enforce in the Harness](ai/claude-code/claude-code-best-practices.en.md) | AI / claude-code | [📢](https://blog.csdn.net/PhilZhou/article/details/171291736) |
@@ -22,9 +23,12 @@
 | 2026-11-22 | `NEW` | [EKS Pod 翻倍后 CloudHSM 报错："The HSM could not queue the request for processing"](cloud/aws/cloudhsm/cloudhsm-throttling-on-eks.zh.md) | Cloud / aws | [📢](https://blog.csdn.net/PhilZhou/article/details/171223960) |
 | 2026-11-16 | `NEW` | [Best practices for Claude Code](ai/claude-code/best-practice-of-claude.md) | AI / claude-code |  |
 | 2026-10-28 | `NEW` | [Mobile App Sideloading Attacks: Trust Chains, Weak Points and Defences on Android and iOS](security/mobile-security/sideloading-attack-android-ios.en.md) | Security / mobile-security | [📢](https://blog.csdn.net/PhilZhou/article/details/169528849) |
-| 2026-10-28 | `UPD` | [移动 App 侧载攻击：Android 与 iOS 的信任链、突破口与防护](security/mobile-security/sideloading-attack-android-ios.zh.md) | Security / mobile-security | [📢](https://blog.csdn.net/PhilZhou/article/details/169528154) |
 
-### 2026-12-02 — 1 篇
+### 2026-12-02 — 2 篇
+
+**Add article: Swift Combine vs RxJS comparison; refresh LATEST.md** (`efce2cd`)
+
+- `NEW` [Swift Combine vs RxJS: One Idea, Two Runtimes](languages/paradigms/combine-vs-rxjs.en.md) — *Languages / paradigms*
 
 **Add article: how RxJS does reactive programming (Observables under the hood)** (`63382f3`)
 
@@ -132,7 +136,7 @@
 - `NEW` [Reverse Proxy: First Principles, from the Bank Edge to the AI Gateway](security/reverse-proxy/reverse-proxy.en.md) — *Security / reverse-proxy* · [📢 CSDN](https://blog.csdn.net/PhilZhou/article/details/166894093)
 - `NEW` [反向代理：从银行边缘网关到 AI 网关的第一性原理](security/reverse-proxy/reverse-proxy.zh.md) — *Security / reverse-proxy* · [📢 CSDN](https://blog.csdn.net/PhilZhou/article/details/166894018)
 
-### 2026-09-23 — 4 篇
+### 2026-09-23 — 3 篇
 
 **add Chinese version of the Nginx reverse proxy article — bilingual set complete** (`e4ab9ac`)
 
@@ -142,11 +146,10 @@
 **convention: never put a date in an article filename; strip dates from the KAN batch** (`295e6a8`)
 
 - `UPD` [User Behaviour Analysis With Tealium and Sentry](devops/observability/user-behaviour-analysis-tealium-sentry.md) — *DevOps / observability* · [📢 CSDN](https://blog.csdn.net/PhilZhou/article/details/165882160)
-- `UPD` [CountDownLatch in Java](languages/java/countdownlatch-in-java.en.md) — *Languages / java* · [📢 CSDN](https://blog.csdn.net/PhilZhou/article/details/165882240)
 
-*另有 127 条更早的改动未列出（见下方完整目录）。*
+*另有 128 条更早的改动未列出（见下方完整目录）。*
 
-## 全部文章 · 按加入时间 / All articles by date added（共 292 篇）
+## 全部文章 · 按加入时间 / All articles by date added（共 293 篇）
 
 回答「这篇是什么时候写的」。日期取自该文件**首次进入 git 历史**的提交
 （经 `--follow` 追踪重命名），因此仅被目录重组移动过的文件仍保留原始日期。
@@ -154,6 +157,7 @@
 
 ### 2026-12
 
+- `2026-12-02` · **languages** — [Swift Combine vs RxJS: One Idea, Two Runtimes](languages/paradigms/combine-vs-rxjs.en.md)
 - `2026-12-02` · **languages** — [How RxJS Does Reactive Programming: Observables Under the Hood](languages/javascript/rxjs-under-the-hood.en.md)
 - `2026-12-01` · **mobile** — [Swift Combine: Publishers, Subscribers and Operators](mobile/ios/combine-framework.en.md)
 
