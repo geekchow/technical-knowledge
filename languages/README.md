@@ -37,6 +37,7 @@ Java, Python, JavaScript and programming paradigms.
 
 **Paradigms**
 
+- [Swift Combine vs RxJS: One Idea, Two Runtimes](paradigms/combine-vs-rxjs.en.md)
 - [Light state cycle detection bug](paradigms/Light-state-cycle-detection-bug.md)
 
 **Paradigms › Imperative Vs Declarative Program**
