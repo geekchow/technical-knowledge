@@ -252,6 +252,20 @@
       "url": "https://blog.csdn.net/PhilZhou/article/details/171291736",
       "title": "Best Practices for Claude Code: Guide the Model, Enforce in the Harness",
       "published": "2026-11-24"
+    },
+    "rxjs-under-the-hood.en.md": {
+      "src": "languages/javascript/rxjs-under-the-hood.en.md",
+      "articleId": "172126875",
+      "url": "https://blog.csdn.net/PhilZhou/article/details/172126875",
+      "title": "How RxJS Does Reactive Programming: Observables Under the Hood",
+      "published": "2026-12-09"
+    },
+    "combine-vs-rxjs.en.md": {
+      "src": "languages/paradigms/combine-vs-rxjs.en.md",
+      "articleId": "172126881",
+      "url": "https://blog.csdn.net/PhilZhou/article/details/172126881",
+      "title": "Swift Combine vs RxJS: One Idea, Two Runtimes",
+      "published": "2026-12-09"
     }
   }
 }

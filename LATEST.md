@@ -3,8 +3,8 @@
 [← 返回总索引](./README.md)
 
 > 本页由 `scripts/gen-latest.py` 生成，请勿手工编辑。
-> 生成时间：2026-12-02（HEAD `0437198`）
-> 📢 = 已发布到 CSDN（共 57 篇），链接指向线上文章。
+> 生成时间：2026-12-09（HEAD `a5c1c56`）
+> 📢 = 已发布到 CSDN（共 59 篇），链接指向线上文章。
 
 ## 最近改动 / Recently added or updated
 
@@ -15,8 +15,8 @@
 |---|---|---|---|---|
 | 2026-12-02 | `UPD` | [Reactive Programming with RxJS: Async as a Stream You Can Operate On](languages/javascript/reactive-programming.en.md) | Languages / javascript |  |
 | 2026-12-02 | `UPD` | [RxJS 响应式编程：把异步当成一条可以操作的流](languages/javascript/reactive-programming.zh.md) | Languages / javascript |  |
-| 2026-12-02 | `NEW` | [Swift Combine vs RxJS: One Idea, Two Runtimes](languages/paradigms/combine-vs-rxjs.en.md) | Languages / paradigms |  |
-| 2026-12-02 | `NEW` | [How RxJS Does Reactive Programming: Observables Under the Hood](languages/javascript/rxjs-under-the-hood.en.md) | Languages / javascript |  |
+| 2026-12-02 | `NEW` | [Swift Combine vs RxJS: One Idea, Two Runtimes](languages/paradigms/combine-vs-rxjs.en.md) | Languages / paradigms | [📢](https://blog.csdn.net/PhilZhou/article/details/172126881) |
+| 2026-12-02 | `NEW` | [How RxJS Does Reactive Programming: Observables Under the Hood](languages/javascript/rxjs-under-the-hood.en.md) | Languages / javascript | [📢](https://blog.csdn.net/PhilZhou/article/details/172126875) |
 | 2026-12-01 | `NEW` | [Swift Combine: Publishers, Subscribers and Operators](mobile/ios/combine-framework.en.md) | Mobile / ios |  |
 | 2026-11-24 | `NEW` | [Best Practices for Claude Code: Guide the Model, Enforce in the Harness](ai/claude-code/claude-code-best-practices.en.md) | AI / claude-code | [📢](https://blog.csdn.net/PhilZhou/article/details/171291736) |
 | 2026-11-22 | `UPD` | [502s When New Pods Join an ALB Before They Can Serve](cloud/aws/eks/alb-502-new-pods-not-ready.en.md) | Cloud / aws | [📢](https://blog.csdn.net/PhilZhou/article/details/171291128) |
@@ -33,11 +33,11 @@
 
 **Add article: Swift Combine vs RxJS comparison; refresh LATEST.md** (`efce2cd`)
 
-- `NEW` [Swift Combine vs RxJS: One Idea, Two Runtimes](languages/paradigms/combine-vs-rxjs.en.md) — *Languages / paradigms*
+- `NEW` [Swift Combine vs RxJS: One Idea, Two Runtimes](languages/paradigms/combine-vs-rxjs.en.md) — *Languages / paradigms* · [📢 CSDN](https://blog.csdn.net/PhilZhou/article/details/172126881)
 
 **Add article: how RxJS does reactive programming (Observables under the hood)** (`63382f3`)
 
-- `NEW` [How RxJS Does Reactive Programming: Observables Under the Hood](languages/javascript/rxjs-under-the-hood.en.md) — *Languages / javascript*
+- `NEW` [How RxJS Does Reactive Programming: Observables Under the Hood](languages/javascript/rxjs-under-the-hood.en.md) — *Languages / javascript* · [📢 CSDN](https://blog.csdn.net/PhilZhou/article/details/172126875)
 
 ### 2026-12-01 — 1 篇
 
@@ -157,8 +157,8 @@
 
 ### 2026-12
 
-- `2026-12-02` · **languages** — [Swift Combine vs RxJS: One Idea, Two Runtimes](languages/paradigms/combine-vs-rxjs.en.md)
-- `2026-12-02` · **languages** — [How RxJS Does Reactive Programming: Observables Under the Hood](languages/javascript/rxjs-under-the-hood.en.md)
+- `2026-12-02` · **languages** — [Swift Combine vs RxJS: One Idea, Two Runtimes](languages/paradigms/combine-vs-rxjs.en.md) · [📢 CSDN](https://blog.csdn.net/PhilZhou/article/details/172126881)
+- `2026-12-02` · **languages** — [How RxJS Does Reactive Programming: Observables Under the Hood](languages/javascript/rxjs-under-the-hood.en.md) · [📢 CSDN](https://blog.csdn.net/PhilZhou/article/details/172126875)
 - `2026-12-01` · **mobile** — [Swift Combine: Publishers, Subscribers and Operators](mobile/ios/combine-framework.en.md)
 
 ### 2026-11
