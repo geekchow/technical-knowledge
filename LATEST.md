@@ -3,7 +3,7 @@
 [← 返回总索引](./README.md)
 
 > 本页由 `scripts/gen-latest.py` 生成，请勿手工编辑。
-> 生成时间：2026-12-09（HEAD `a5c1c56`）
+> 生成时间：2026-12-09（HEAD `953f12f`）
 > 📢 = 已发布到 CSDN（共 59 篇），链接指向线上文章。
 
 ## 最近改动 / Recently added or updated
@@ -13,6 +13,7 @@
 
 | 日期 | | 文档 | 分类 | CSDN |
 |---|---|---|---|---|
+| 2026-12-09 | `UPD` | [Crash course for kubernetes](devops/kubernetes/ckda/crash-course-for-kubernetes.md) | DevOps / kubernetes |  |
 | 2026-12-02 | `UPD` | [Reactive Programming with RxJS: Async as a Stream You Can Operate On](languages/javascript/reactive-programming.en.md) | Languages / javascript |  |
 | 2026-12-02 | `UPD` | [RxJS 响应式编程：把异步当成一条可以操作的流](languages/javascript/reactive-programming.zh.md) | Languages / javascript |  |
 | 2026-12-02 | `NEW` | [Swift Combine vs RxJS: One Idea, Two Runtimes](languages/paradigms/combine-vs-rxjs.en.md) | Languages / paradigms | [📢](https://blog.csdn.net/PhilZhou/article/details/172126881) |
@@ -22,7 +23,12 @@
 | 2026-11-22 | `UPD` | [502s When New Pods Join an ALB Before They Can Serve](cloud/aws/eks/alb-502-new-pods-not-ready.en.md) | Cloud / aws | [📢](https://blog.csdn.net/PhilZhou/article/details/171291128) |
 | 2026-11-22 | `NEW` | [新 Pod 尚未就绪就被挂到 ALB 上导致 502](cloud/aws/eks/alb-502-new-pods-not-ready.zh.md) | Cloud / aws | [📢](https://blog.csdn.net/PhilZhou/article/details/171224229) |
 | 2026-11-22 | `UPD` | [Doubling EKS Pods Broke CloudHSM: "The HSM could not queue the request for processing"](cloud/aws/cloudhsm/cloudhsm-throttling-on-eks.en.md) | Cloud / aws | [📢](https://blog.csdn.net/PhilZhou/article/details/171224044) |
-| 2026-11-22 | `NEW` | [EKS Pod 翻倍后 CloudHSM 报错："The HSM could not queue the request for processing"](cloud/aws/cloudhsm/cloudhsm-throttling-on-eks.zh.md) | Cloud / aws | [📢](https://blog.csdn.net/PhilZhou/article/details/171223960) |
+
+### 2026-12-09 — 1 篇
+
+**Kubernetes crash course: add architecture-at-a-glance diagram and walkthrough** (`953f12f`)
+
+- `UPD` [Crash course for kubernetes](devops/kubernetes/ckda/crash-course-for-kubernetes.md) — *DevOps / kubernetes*
 
 ### 2026-12-02 — 4 篇
 
@@ -141,13 +147,7 @@
 - `NEW` [Reverse Proxy: First Principles, from the Bank Edge to the AI Gateway](security/reverse-proxy/reverse-proxy.en.md) — *Security / reverse-proxy* · [📢 CSDN](https://blog.csdn.net/PhilZhou/article/details/166894093)
 - `NEW` [反向代理：从银行边缘网关到 AI 网关的第一性原理](security/reverse-proxy/reverse-proxy.zh.md) — *Security / reverse-proxy* · [📢 CSDN](https://blog.csdn.net/PhilZhou/article/details/166894018)
 
-### 2026-09-23 — 1 篇
-
-**add Chinese version of the Nginx reverse proxy article — bilingual set complete** (`e4ab9ac`)
-
-- `NEW` [Nginx 做反向代理：角色、实现，以及那些会咬人的默认值](devops/networking/nginx-as-a-reverse-proxy.zh.md) — *DevOps / networking* · [📢 CSDN](https://blog.csdn.net/PhilZhou/article/details/166574545)
-
-*另有 128 条更早的改动未列出（见下方完整目录）。*
+*另有 129 条更早的改动未列出（见下方完整目录）。*
 
 ## 全部文章 · 按加入时间 / All articles by date added（共 293 篇）
 
