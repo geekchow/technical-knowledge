@@ -266,6 +266,13 @@
       "url": "https://blog.csdn.net/PhilZhou/article/details/172126881",
       "title": "Swift Combine vs RxJS: One Idea, Two Runtimes",
       "published": "2026-12-09"
+    },
+    "combine-framework.en.md": {
+      "src": "mobile/ios/combine-framework.en.md",
+      "articleId": "172320227",
+      "url": "https://blog.csdn.net/PhilZhou/article/details/172320227",
+      "title": "Swift Combine: Publishers, Subscribers and Operators",
+      "published": "2026-12-12"
     }
   }
 }
