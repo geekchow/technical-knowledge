@@ -3,8 +3,8 @@
 [← 返回总索引](./README.md)
 
 > 本页由 `scripts/gen-latest.py` 生成，请勿手工编辑。
-> 生成时间：2026-12-12（HEAD `04e4331`）
-> 📢 = 已发布到 CSDN（共 60 篇），链接指向线上文章。
+> 生成时间：2026-12-12（HEAD `812c51e`）
+> 📢 = 已发布到 CSDN（共 61 篇），链接指向线上文章。
 
 ## 最近改动 / Recently added or updated
 
@@ -86,7 +86,7 @@
 
 **Add bilingual article: inspecting an iOS app's network traffic** (`4228d95`)
 
-- `NEW` [Inspecting an iOS App's Network Traffic: Instruments, Proxyman, mitmproxy, Pulse and More](mobile/ios/inspect-ios-network-traffic.en.md) — *Mobile / ios*
+- `NEW` [Inspecting an iOS App's Network Traffic: Instruments, Proxyman, mitmproxy, Pulse and More](mobile/ios/inspect-ios-network-traffic.en.md) — *Mobile / ios* · [📢 CSDN](https://blog.csdn.net/PhilZhou/article/details/172320255)
 - `NEW` [iOS App 网络抓包全指南：Instruments、Proxyman、mitmproxy、Pulse 怎么选](mobile/ios/inspect-ios-network-traffic.zh.md) — *Mobile / ios* · [📢 CSDN](https://blog.csdn.net/PhilZhou/article/details/169231342)
 
 ### 2026-10-25 — 4 篇
@@ -175,7 +175,7 @@
 - `2026-10-28` · **security** — [移动 App 侧载攻击：Android 与 iOS 的信任链、突破口与防护](security/mobile-security/sideloading-attack-android-ios.zh.md) · [📢 CSDN](https://blog.csdn.net/PhilZhou/article/details/169528154)
 - `2026-10-28` · **security** — [Mobile App Sideloading Attacks: Trust Chains, Weak Points and Defences on Android and iOS](security/mobile-security/sideloading-attack-android-ios.en.md) · [📢 CSDN](https://blog.csdn.net/PhilZhou/article/details/169528849)
 - `2026-10-26` · **mobile** — [iOS App 网络抓包全指南：Instruments、Proxyman、mitmproxy、Pulse 怎么选](mobile/ios/inspect-ios-network-traffic.zh.md) · [📢 CSDN](https://blog.csdn.net/PhilZhou/article/details/169231342)
-- `2026-10-26` · **mobile** — [Inspecting an iOS App's Network Traffic: Instruments, Proxyman, mitmproxy, Pulse and More](mobile/ios/inspect-ios-network-traffic.en.md)
+- `2026-10-26` · **mobile** — [Inspecting an iOS App's Network Traffic: Instruments, Proxyman, mitmproxy, Pulse and More](mobile/ios/inspect-ios-network-traffic.en.md) · [📢 CSDN](https://blog.csdn.net/PhilZhou/article/details/172320255)
 - `2026-10-25` · **languages** — [管程是怎么实现的：从操作系统内核到 HotSpot 对象监视器](languages/java/monitor-implementation-os-and-hotspot.zh.md) · [📢 CSDN](https://blog.csdn.net/PhilZhou/article/details/169057877)
 - `2026-10-25` · **languages** — [How Monitors Are Implemented: From the OS Kernel to the HotSpot ObjectMonitor](languages/java/monitor-implementation-os-and-hotspot.en.md) · [📢 CSDN](https://blog.csdn.net/PhilZhou/article/details/169058025)
 - `2026-10-22` · **languages** — [Spring Boot 集成 Swagger / OpenAPI：用 springdoc-openapi 生成接口文档](languages/java/springboot/springboot-openapi-swagger.zh.md) · [📢 CSDN](https://blog.csdn.net/PhilZhou/article/details/168758658)

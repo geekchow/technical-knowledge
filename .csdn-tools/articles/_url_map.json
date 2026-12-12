@@ -273,6 +273,13 @@
       "url": "https://blog.csdn.net/PhilZhou/article/details/172320227",
       "title": "Swift Combine: Publishers, Subscribers and Operators",
       "published": "2026-12-12"
+    },
+    "inspect-ios-network-traffic.en.md": {
+      "src": "mobile/ios/inspect-ios-network-traffic.en.md",
+      "articleId": "172320255",
+      "url": "https://blog.csdn.net/PhilZhou/article/details/172320255",
+      "title": "Inspecting an iOS App's Network Traffic: Instruments, Proxyman, mitmproxy, Pulse and More",
+      "published": "2026-12-12"
     }
   }
 }
