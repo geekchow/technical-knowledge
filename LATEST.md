@@ -3,7 +3,7 @@
 [← 返回总索引](./README.md)
 
 > 本页由 `scripts/gen-latest.py` 生成，请勿手工编辑。
-> 生成时间：2026-12-13（HEAD `ab4f79a`）
+> 生成时间：2026-12-13（HEAD `17773c9`）
 > 📢 = 已发布到 CSDN（共 62 篇），链接指向线上文章。
 
 ## 最近改动 / Recently added or updated
@@ -13,8 +13,9 @@
 
 | 日期 | | 文档 | 分类 | CSDN |
 |---|---|---|---|---|
+| 2026-12-13 | `NEW` | [memsearch in Depth: How a Conversation Becomes Memory Shared Across Agent Tools](ai/agents/memsearch-shared-agent-memory.en.md) | AI / agents |  |
+| 2026-12-13 | `UPD` | [memsearch 深入拆解：一段对话是怎么变成跨工具共享记忆的](ai/agents/memsearch-shared-agent-memory.zh.md) | AI / agents | [📢](https://blog.csdn.net/PhilZhou/article/details/172374814) |
 | 2026-12-13 | `UPD` | [AI Agent 记忆的 6 个层级：从 CLAUDE.md 到「统一大脑」](ai/agents/ai-agent-memory-6-levels.md) | AI / agents |  |
-| 2026-12-13 | `NEW` | [memsearch 深入拆解：一段对话是怎么变成跨工具共享记忆的](ai/agents/memsearch-shared-agent-memory.zh.md) | AI / agents | [📢](https://blog.csdn.net/PhilZhou/article/details/172374814) |
 | 2026-12-09 | `UPD` | [Crash course for kubernetes](devops/kubernetes/ckda/crash-course-for-kubernetes.md) | DevOps / kubernetes |  |
 | 2026-12-02 | `UPD` | [Reactive Programming with RxJS: Async as a Stream You Can Operate On](languages/javascript/reactive-programming.en.md) | Languages / javascript |  |
 | 2026-12-02 | `UPD` | [RxJS 响应式编程：把异步当成一条可以操作的流](languages/javascript/reactive-programming.zh.md) | Languages / javascript |  |
@@ -22,14 +23,17 @@
 | 2026-12-02 | `NEW` | [How RxJS Does Reactive Programming: Observables Under the Hood](languages/javascript/rxjs-under-the-hood.en.md) | Languages / javascript | [📢](https://blog.csdn.net/PhilZhou/article/details/172126875) |
 | 2026-12-01 | `NEW` | [Swift Combine: Publishers, Subscribers and Operators](mobile/ios/combine-framework.en.md) | Mobile / ios | [📢](https://blog.csdn.net/PhilZhou/article/details/172320227) |
 | 2026-11-24 | `NEW` | [Best Practices for Claude Code: Guide the Model, Enforce in the Harness](ai/claude-code/claude-code-best-practices.en.md) | AI / claude-code | [📢](https://blog.csdn.net/PhilZhou/article/details/171291736) |
-| 2026-11-22 | `UPD` | [502s When New Pods Join an ALB Before They Can Serve](cloud/aws/eks/alb-502-new-pods-not-ready.en.md) | Cloud / aws | [📢](https://blog.csdn.net/PhilZhou/article/details/171291128) |
 
-### 2026-12-13 — 2 篇
+### 2026-12-13 — 3 篇
+
+**Add English version of the memsearch deep-dive article; cross-link the pair** (`17773c9`)
+
+- `NEW` [memsearch in Depth: How a Conversation Becomes Memory Shared Across Agent Tools](ai/agents/memsearch-shared-agent-memory.en.md) — *AI / agents*
+- `UPD` [memsearch 深入拆解：一段对话是怎么变成跨工具共享记忆的](ai/agents/memsearch-shared-agent-memory.zh.md) — *AI / agents* · [📢 CSDN](https://blog.csdn.net/PhilZhou/article/details/172374814)
 
 **Add article: memsearch deep dive (shared agent memory across Claude Code, Codex, OpenClaw)** (`f3d81c9`)
 
 - `UPD` [AI Agent 记忆的 6 个层级：从 CLAUDE.md 到「统一大脑」](ai/agents/ai-agent-memory-6-levels.md) — *AI / agents*
-- `NEW` [memsearch 深入拆解：一段对话是怎么变成跨工具共享记忆的](ai/agents/memsearch-shared-agent-memory.zh.md) — *AI / agents* · [📢 CSDN](https://blog.csdn.net/PhilZhou/article/details/172374814)
 
 ### 2026-12-09 — 1 篇
 
@@ -141,15 +145,9 @@
 
 - `NEW` [飞书一句话，自动派给对应项目的 Claude Code：把 Hermes 改造成项目路由器](ai/hermes/feishu-project-router.md) — *AI / hermes*
 
-### 2026-10-08 — 1 篇
+*另有 131 条更早的改动未列出（见下方完整目录）。*
 
-**add Chinese version of the chrome-devtools-mcp vs Playwright article — bilingual set complete** (`882dd4e`)
-
-- `NEW` [chrome-devtools-mcp 与 Playwright：调试者的眼睛 vs. 测试者的手](ai/claude-code/chrome-devtools-mcp-vs-playwright.zh.md) — *AI / claude-code* · [📢 CSDN](https://blog.csdn.net/PhilZhou/article/details/167388470)
-
-*另有 130 条更早的改动未列出（见下方完整目录）。*
-
-## 全部文章 · 按加入时间 / All articles by date added（共 294 篇）
+## 全部文章 · 按加入时间 / All articles by date added（共 295 篇）
 
 回答「这篇是什么时候写的」。日期取自该文件**首次进入 git 历史**的提交
 （经 `--follow` 追踪重命名），因此仅被目录重组移动过的文件仍保留原始日期。
@@ -158,6 +156,7 @@
 ### 2026-12
 
 - `2026-12-13` · **ai** — [memsearch 深入拆解：一段对话是怎么变成跨工具共享记忆的](ai/agents/memsearch-shared-agent-memory.zh.md) · [📢 CSDN](https://blog.csdn.net/PhilZhou/article/details/172374814)
+- `2026-12-13` · **ai** — [memsearch in Depth: How a Conversation Becomes Memory Shared Across Agent Tools](ai/agents/memsearch-shared-agent-memory.en.md)
 - `2026-12-02` · **languages** — [Swift Combine vs RxJS: One Idea, Two Runtimes](languages/paradigms/combine-vs-rxjs.en.md) · [📢 CSDN](https://blog.csdn.net/PhilZhou/article/details/172126881)
 - `2026-12-02` · **languages** — [How RxJS Does Reactive Programming: Observables Under the Hood](languages/javascript/rxjs-under-the-hood.en.md) · [📢 CSDN](https://blog.csdn.net/PhilZhou/article/details/172126875)
 - `2026-12-01` · **mobile** — [Swift Combine: Publishers, Subscribers and Operators](mobile/ios/combine-framework.en.md) · [📢 CSDN](https://blog.csdn.net/PhilZhou/article/details/172320227)
