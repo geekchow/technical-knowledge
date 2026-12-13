@@ -194,6 +194,8 @@ John Conneely 在 [How I Finally Sorted My Claude Code Memory](https://www.young
 
 [zilliztech/memsearch](https://github.com/zilliztech/memsearch)，MIT，约 2.4k star，Python 为主。它是这一层里工程完成度最高的。
 
+> 深入拆解（Hook 流程、去重、RRF 算分、跨工具共享配置、落地风险）见 [memsearch 深入拆解](./memsearch-shared-agent-memory.zh.md)。
+
 **核心设计哲学**（原文）：
 
 > *"Markdown files are always the source of truth — Milvus is a rebuildable shadow index."*
