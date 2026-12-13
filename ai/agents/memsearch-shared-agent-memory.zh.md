@@ -4,6 +4,7 @@
 > **本文做了什么**：原文讲清了 memsearch「是什么、为什么值得看」。本文顺着它的源码和文档往下挖：每个 Hook 具体干了什么、索引怎么去重、混合检索怎么算分、跨工具共享要怎么配、和 claude-mem / Claude Code 原生记忆差在哪，以及落地前要处理的风险。
 > **核实日期**：2026-12-13，对照 `zilliztech/memsearch` 主分支与 PyPI v0.4.30。版本迭代很快，使用前请复核。
 > **姊妹篇**：[AI Agent 记忆的 6 个层级](./ai-agent-memory-6-levels.md) 在 Level 3 里简要介绍过 memsearch，本文是它的展开。
+> **English version**: [memsearch in Depth](./memsearch-shared-agent-memory.en.md)
 
 ---
 
