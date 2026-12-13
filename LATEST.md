@@ -3,8 +3,8 @@
 [← 返回总索引](./README.md)
 
 > 本页由 `scripts/gen-latest.py` 生成，请勿手工编辑。
-> 生成时间：2026-12-13（HEAD `f3d81c9`）
-> 📢 = 已发布到 CSDN（共 61 篇），链接指向线上文章。
+> 生成时间：2026-12-13（HEAD `ab4f79a`）
+> 📢 = 已发布到 CSDN（共 62 篇），链接指向线上文章。
 
 ## 最近改动 / Recently added or updated
 
@@ -14,7 +14,7 @@
 | 日期 | | 文档 | 分类 | CSDN |
 |---|---|---|---|---|
 | 2026-12-13 | `UPD` | [AI Agent 记忆的 6 个层级：从 CLAUDE.md 到「统一大脑」](ai/agents/ai-agent-memory-6-levels.md) | AI / agents |  |
-| 2026-12-13 | `NEW` | [memsearch 深入拆解：一段对话是怎么变成跨工具共享记忆的](ai/agents/memsearch-shared-agent-memory.zh.md) | AI / agents |  |
+| 2026-12-13 | `NEW` | [memsearch 深入拆解：一段对话是怎么变成跨工具共享记忆的](ai/agents/memsearch-shared-agent-memory.zh.md) | AI / agents | [📢](https://blog.csdn.net/PhilZhou/article/details/172374814) |
 | 2026-12-09 | `UPD` | [Crash course for kubernetes](devops/kubernetes/ckda/crash-course-for-kubernetes.md) | DevOps / kubernetes |  |
 | 2026-12-02 | `UPD` | [Reactive Programming with RxJS: Async as a Stream You Can Operate On](languages/javascript/reactive-programming.en.md) | Languages / javascript |  |
 | 2026-12-02 | `UPD` | [RxJS 响应式编程：把异步当成一条可以操作的流](languages/javascript/reactive-programming.zh.md) | Languages / javascript |  |
@@ -29,7 +29,7 @@
 **Add article: memsearch deep dive (shared agent memory across Claude Code, Codex, OpenClaw)** (`f3d81c9`)
 
 - `UPD` [AI Agent 记忆的 6 个层级：从 CLAUDE.md 到「统一大脑」](ai/agents/ai-agent-memory-6-levels.md) — *AI / agents*
-- `NEW` [memsearch 深入拆解：一段对话是怎么变成跨工具共享记忆的](ai/agents/memsearch-shared-agent-memory.zh.md) — *AI / agents*
+- `NEW` [memsearch 深入拆解：一段对话是怎么变成跨工具共享记忆的](ai/agents/memsearch-shared-agent-memory.zh.md) — *AI / agents* · [📢 CSDN](https://blog.csdn.net/PhilZhou/article/details/172374814)
 
 ### 2026-12-09 — 1 篇
 
@@ -157,7 +157,7 @@
 
 ### 2026-12
 
-- `2026-12-13` · **ai** — [memsearch 深入拆解：一段对话是怎么变成跨工具共享记忆的](ai/agents/memsearch-shared-agent-memory.zh.md)
+- `2026-12-13` · **ai** — [memsearch 深入拆解：一段对话是怎么变成跨工具共享记忆的](ai/agents/memsearch-shared-agent-memory.zh.md) · [📢 CSDN](https://blog.csdn.net/PhilZhou/article/details/172374814)
 - `2026-12-02` · **languages** — [Swift Combine vs RxJS: One Idea, Two Runtimes](languages/paradigms/combine-vs-rxjs.en.md) · [📢 CSDN](https://blog.csdn.net/PhilZhou/article/details/172126881)
 - `2026-12-02` · **languages** — [How RxJS Does Reactive Programming: Observables Under the Hood](languages/javascript/rxjs-under-the-hood.en.md) · [📢 CSDN](https://blog.csdn.net/PhilZhou/article/details/172126875)
 - `2026-12-01` · **mobile** — [Swift Combine: Publishers, Subscribers and Operators](mobile/ios/combine-framework.en.md) · [📢 CSDN](https://blog.csdn.net/PhilZhou/article/details/172320227)

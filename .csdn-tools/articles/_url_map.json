@@ -280,6 +280,13 @@
       "url": "https://blog.csdn.net/PhilZhou/article/details/172320255",
       "title": "Inspecting an iOS App's Network Traffic: Instruments, Proxyman, mitmproxy, Pulse and More",
       "published": "2026-12-12"
+    },
+    "memsearch-shared-agent-memory.zh.md": {
+      "src": "ai/agents/memsearch-shared-agent-memory.zh.md",
+      "articleId": "172374814",
+      "url": "https://blog.csdn.net/PhilZhou/article/details/172374814",
+      "title": "memsearch 深入拆解：一段对话是怎么变成跨工具共享记忆的",
+      "published": "2026-12-13"
     }
   }
 }
