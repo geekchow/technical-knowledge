@@ -287,6 +287,13 @@
       "url": "https://blog.csdn.net/PhilZhou/article/details/172374814",
       "title": "memsearch 深入拆解：一段对话是怎么变成跨工具共享记忆的",
       "published": "2026-12-13"
+    },
+    "bun-process-management.zh.md": {
+      "src": "languages/javascript/bun-process-management.zh.md",
+      "articleId": "173103146",
+      "url": "https://blog.csdn.net/PhilZhou/article/details/173103146",
+      "title": "用 Bun 做进程编排：Bun.spawn、spawnSync 与子进程管理",
+      "published": "2026-12-26"
     }
   }
 }
