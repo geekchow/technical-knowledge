@@ -5,6 +5,8 @@
 > Bun 的主张是：这些全部收敛成一个叫 `bun` 的二进制，并且快一个数量级。这篇讲清楚 Bun 到底是什么、替代了什么、哪些部分今天就能放心用、哪些地方仍然会咬人。
 >
 > 英文版：[bun-runtime-and-toolkit.en.md](./bun-runtime-and-toolkit.en.md)
+>
+> 延伸阅读（子进程编排）：[用 Bun 做进程编排：Bun.spawn、spawnSync 与子进程管理](./bun-process-management.zh.md)
 
 参考版本：**Bun v1.4**（2026 年 8 月发布）。官网：<https://bun.sh>
 
