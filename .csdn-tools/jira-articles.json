@@ -67,6 +67,30 @@
       "status": "To Do",
       "articleId": "168758708",
       "csdnUrl": "https://blog.csdn.net/PhilZhou/article/details/168758708"
+    },
+    "KAN-101": {
+      "jiraId": "KAN-101",
+      "summary": "AWS IAM work mechanism",
+      "title": "AWS IAM 权限评估全流程：从显式 Deny 到跨账号 AssumeRole",
+      "articlePath": "cloud/aws/iam/aws-iam-policy-evaluation.zh.md",
+      "status": "To Do",
+      "_note": "KAN-101, KAN-102 and KAN-103 were combined into one article."
+    },
+    "KAN-102": {
+      "jiraId": "KAN-102",
+      "summary": "AWS IAM Policy Evaluation Flow",
+      "title": "AWS IAM 权限评估全流程：从显式 Deny 到跨账号 AssumeRole",
+      "articlePath": "cloud/aws/iam/aws-iam-policy-evaluation.zh.md",
+      "status": "To Do",
+      "_note": "Combined with KAN-101 and KAN-103."
+    },
+    "KAN-103": {
+      "jiraId": "KAN-103",
+      "summary": "Cross-Account Role Assumption & Resource Access (S3 Read Example)",
+      "title": "AWS IAM 权限评估全流程：从显式 Deny 到跨账号 AssumeRole",
+      "articlePath": "cloud/aws/iam/aws-iam-policy-evaluation.zh.md",
+      "status": "To Do",
+      "_note": "Combined with KAN-101 and KAN-102."
     }
   }
 }

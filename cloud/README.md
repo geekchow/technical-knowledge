@@ -28,6 +28,10 @@ AWS services — EKS, networking, DynamoDB, Lambda, IAM/KMS.
 - [What is AWS EKS?](aws/eks/AWS-EKS.md)
 - [ECS vs EKS](aws/eks/ECS-vs-EKS.md)
 
+**AWS › IAM**
+
+- [AWS IAM 权限评估全流程：从显式 Deny 到跨账号 AssumeRole](aws/iam/aws-iam-policy-evaluation.zh.md)
+
 **AWS › IPv4**
 
 - [IPv4 + CIDR + Subnet](aws/ipv4/IPv4%2BCIDR%2BSubNet.md)
