@@ -3,7 +3,7 @@
 [← 返回总索引](./README.md)
 
 > 本页由 `scripts/gen-latest.py` 生成，请勿手工编辑。
-> 生成时间：2026-12-27（HEAD `7f5d2c4`）
+> 生成时间：2026-12-27（HEAD `310cdd1`）
 > 📢 = 已发布到 CSDN（共 63 篇），链接指向线上文章。
 
 ## 最近改动 / Recently added or updated
@@ -13,6 +13,7 @@
 
 | 日期 | | 文档 | 分类 | CSDN |
 |---|---|---|---|---|
+| 2026-12-27 | `NEW` | [AWS IAM 权限评估全流程：从显式 Deny 到跨账号 AssumeRole](cloud/aws/iam/aws-iam-policy-evaluation.zh.md) | Cloud / aws |  |
 | 2026-12-26 | `NEW` | [用 Bun 做进程编排：Bun.spawn、spawnSync 与子进程管理](languages/javascript/bun-process-management.zh.md) | Languages / javascript | [📢](https://blog.csdn.net/PhilZhou/article/details/173103146) |
 | 2026-12-26 | `UPD` | [Bun：把 JavaScript 工具链压缩成一个二进制](languages/javascript/bun-runtime-and-toolkit.zh.md) | Languages / javascript |  |
 | 2026-12-13 | `NEW` | [从 claude-mem 迁移到 memsearch：Claude Code 记忆插件实操记录](ai/agents/claude-mem-to-memsearch-migration.zh.md) | AI / agents |  |
@@ -22,7 +23,12 @@
 | 2026-12-09 | `UPD` | [Crash course for kubernetes](devops/kubernetes/ckda/crash-course-for-kubernetes.md) | DevOps / kubernetes |  |
 | 2026-12-02 | `UPD` | [Reactive Programming with RxJS: Async as a Stream You Can Operate On](languages/javascript/reactive-programming.en.md) | Languages / javascript |  |
 | 2026-12-02 | `UPD` | [RxJS 响应式编程：把异步当成一条可以操作的流](languages/javascript/reactive-programming.zh.md) | Languages / javascript |  |
-| 2026-12-02 | `NEW` | [Swift Combine vs RxJS: One Idea, Two Runtimes](languages/paradigms/combine-vs-rxjs.en.md) | Languages / paradigms | [📢](https://blog.csdn.net/PhilZhou/article/details/172126881) |
+
+### 2026-12-27 — 1 篇
+
+**Add article: AWS IAM policy evaluation, from explicit Deny to cross-account AssumeRole** (`310cdd1`)
+
+- `NEW` [AWS IAM 权限评估全流程：从显式 Deny 到跨账号 AssumeRole](cloud/aws/iam/aws-iam-policy-evaluation.zh.md) — *Cloud / aws*
 
 ### 2026-12-26 — 2 篇
 
@@ -134,15 +140,9 @@
 
 - `UPD` [技术讲解仓库链接索引 (Technical Explanation Repos)](technical-repos.md) — *Root*
 
-### 2026-10-20 — 1 篇
+*另有 134 条更早的改动未列出（见下方完整目录）。*
 
-**Add article: building and using a Jenkins shared library** (`8f2c8bd`)
-
-- `NEW` [Building and Using a Jenkins Shared Library](devops/jenkins/jenkins-shared-library.en.md) — *DevOps / jenkins* · [📢 CSDN](https://blog.csdn.net/PhilZhou/article/details/168648279)
-
-*另有 133 条更早的改动未列出（见下方完整目录）。*
-
-## 全部文章 · 按加入时间 / All articles by date added（共 297 篇）
+## 全部文章 · 按加入时间 / All articles by date added（共 298 篇）
 
 回答「这篇是什么时候写的」。日期取自该文件**首次进入 git 历史**的提交
 （经 `--follow` 追踪重命名），因此仅被目录重组移动过的文件仍保留原始日期。
@@ -150,6 +150,7 @@
 
 ### 2026-12
 
+- `2026-12-27` · **cloud** — [AWS IAM 权限评估全流程：从显式 Deny 到跨账号 AssumeRole](cloud/aws/iam/aws-iam-policy-evaluation.zh.md)
 - `2026-12-26` · **languages** — [用 Bun 做进程编排：Bun.spawn、spawnSync 与子进程管理](languages/javascript/bun-process-management.zh.md) · [📢 CSDN](https://blog.csdn.net/PhilZhou/article/details/173103146)
 - `2026-12-13` · **ai** — [memsearch 深入拆解：一段对话是怎么变成跨工具共享记忆的](ai/agents/memsearch-shared-agent-memory.zh.md) · [📢 CSDN](https://blog.csdn.net/PhilZhou/article/details/172374814)
 - `2026-12-13` · **ai** — [memsearch in Depth: How a Conversation Becomes Memory Shared Across Agent Tools](ai/agents/memsearch-shared-agent-memory.en.md)
