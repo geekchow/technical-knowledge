@@ -75,7 +75,8 @@ IAM 是 AWS 所有 API 调用的认证与授权系统。每个请求它只回答
 几点补充：
 
 - **信任策略其实是一种资源策略**，资源就是角色本身。它只回答「谁可以扮演我」，不回答「扮演后能做什么」。
-- **SCP 管的是主体，RCP 管的是资源。** SCP 限制成员账号里的用户和角色能做什么；RCP（2024 年底推出）限制成员账号里的资源能被谁访问，截至撰写时只覆盖部分服务（如 S3、STS、KMS、SQS、Secrets Manager）。
+- **SCP 管的是主体，RCP 管的是资源。** SCP 限制成员账号里的用户和角色能做什么；RCP（2024 年底推出）限制成员账号里的资源能被谁访问。RCP 已支持 S3、STS、KMS、SQS、Secrets Manager、DynamoDB 等数十种服务，但并非全部服务，使用前要查官方的支持列表。
+- **两类组织策略都有豁免。** SCP 不影响管理账号里的用户和角色，RCP 不影响管理账号里的资源；二者都不影响服务关联角色（service-linked role）。
 - 能**授予**权限的只有三种：身份策略、资源策略（含信任策略）。其余全部是「天花板」——它们的 `Allow` 只表示「允许通过这一关」，自己并不授予任何东西。
 
 一个直观的心智模型：
@@ -119,7 +120,7 @@ flowchart TD
 
 1. **收集策略。** AWS 找出与本次请求相关的全部策略：主体的身份策略（内联 + 托管 + 所在组）、权限边界、会话策略、目标资源的资源策略、主体账号和资源账号上生效的 SCP/RCP。
 2. **先找显式 Deny。** 在**所有**策略里查找命中的 `Deny` 语句。只要有一条，立即拒绝，后面的步骤都不再看。这就是「显式 Deny 总是赢」。
-3. **组织护栏：RCP、SCP。** 二者都必须有 `Allow` 覆盖本次动作。默认情况下每个 OU 都挂着 AWS 托管的 `FullAWSAccess`，所以平时感觉不到这一关；一旦有人把它换成白名单式 SCP，没列出的动作就全部隐式拒绝。
+3. **组织护栏：RCP、SCP。** 二者都必须有 `Allow` 覆盖本次动作。默认情况下每个 OU 都挂着 AWS 托管的 `FullAWSAccess`，所以平时感觉不到这一关；一旦有人把它换成白名单式 SCP，没列出的动作就全部隐式拒绝。跨账号时要分清归属：**SCP 看主体所在账号，RCP 看资源所在账号**。
 4. **授权来源：资源策略与身份策略。** 至少要有一个 `Allow` 真正授予这个动作。跨账号时两边都必须授予（第 5 节）。
 5. **天花板：权限边界、会话策略。** 如果主体设置了权限边界、或本次会话传了会话策略，它们也都必须覆盖这个动作。
 6. **全部通过 → 允许。** 每一关里的 Condition 都要求为真；某条 Allow 的 Condition 不满足，就等于这条 Allow 不存在。
@@ -130,7 +131,7 @@ flowchart TD
 
 在**同一个账号内**，身份策略和资源策略是**并集**关系：任何一方 Allow 就够了。比如同账号的 Lambda 角色，即使身份策略里没有 `s3:GetObject`，只要桶策略的 `Principal` 写了这个角色，就能读。
 
-更进一步，如果同账号资源策略的 `Principal` 写的是 **IAM 用户 ARN** 或 **角色会话 ARN**（`arn:aws:sts::…:assumed-role/…`），那么身份策略和权限边界里的**隐式拒绝**都限制不了它。如果写的是**角色 ARN**（`arn:aws:iam::…:role/…`），授权则仍受权限边界和会话策略约束。
+更进一步，如果同账号资源策略的 `Principal` 写的是 **IAM 用户 ARN** 或 **角色会话 ARN**（`arn:aws:sts::…:assumed-role/…`），那么身份策略和权限边界里的**隐式拒绝**都限制不了它（写角色会话 ARN 时，连会话策略也限制不了）。如果写的是**角色 ARN**（`arn:aws:iam::…:role/…`），授权则仍受权限边界和会话策略约束。
 
 注意，这里被绕过的只是「隐式拒绝」。显式 Deny、SCP、RCP 依然生效。
 
@@ -319,7 +320,7 @@ sequenceDiagram
 | A 身份策略（第一跳） | 允许 AssumeRole 到目标角色 | ✅ |
 | B 信任策略（第一跳） | 主体匹配、ExternalId 正确、有 MFA | ✅ 签发临时凭证 |
 | 显式 Deny | TLS 为真、VPCE 匹配，两条 Deny 都不命中 | ✅ 无 Deny |
-| SCP / RCP | 默认 `FullAWSAccess` | ✅ |
+| SCP / RCP | 默认挂着 AWS 托管的全放行策略 | ✅ |
 | 身份策略 | `GetObject` on `reports/*` | ✅ 有 Allow |
 | 权限边界 | `GetObject` 在上限内 | ✅ |
 | 会话策略 | `reports/2025/*` 覆盖该对象 | ✅ |
@@ -425,7 +426,7 @@ aws cloudtrail lookup-events \
 
 使用这些工具时有两点要注意：
 
-- **模拟器不等于真实评估。** `simulate-principal-policy` 能覆盖身份策略、权限边界和 SCP，但对跨账号资源策略、会话策略等需要额外传参或覆盖不全。模拟通过只说明「这几层没问题」，最终以真实调用为准。
+- **模拟器不等于真实评估。** `simulate-principal-policy` 能覆盖身份策略、权限边界和 SCP（但不会指出命中了 SCP 的哪条语句），**不支持 RCP**；跨账号资源策略、会话策略等则需要额外传参或覆盖不全。模拟通过只说明「这几层没问题」，最终以真实调用为准。
 - **读懂错误信息。** 如今大多数服务的 AccessDenied 消息会写明是哪类策略拦的，例如 `…because no identity-based policy allows the s3:GetObject action` 或 `…with an explicit deny in a service control policy`。先看这句话，直接就能定位到第 4 节流程图的哪一关。
 
 ## 8. 小结
@@ -443,4 +444,4 @@ aws cloudtrail lookup-events \
 
 把这些规则压缩成一个排查顺序：**先确认主体 → 看错误信息指向哪类策略 → 先找显式 Deny → 再找缺失的 Allow → 最后检查天花板**。绝大多数 AccessDenied 都能在这五步里定位。
 
-*评估逻辑以 AWS IAM 用户指南中的「Policy evaluation logic」与「Cross-account policy evaluation logic」为准；RCP 支持的服务范围会持续扩展，使用前请查阅最新文档。*
+*评估顺序、同账号资源策略特例、SCP/RCP 豁免范围与策略模拟器的限制，已于 2026-12-27 对照 AWS IAM 用户指南（Policy evaluation logic、Cross-account policy evaluation logic、Testing IAM policies）与 AWS Organizations 用户指南（SCP、RCP）核实；RCP 支持的服务范围会持续扩展，使用前请查阅最新文档。*
