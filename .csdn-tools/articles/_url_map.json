@@ -294,6 +294,13 @@
       "url": "https://blog.csdn.net/PhilZhou/article/details/173103146",
       "title": "用 Bun 做进程编排：Bun.spawn、spawnSync 与子进程管理",
       "published": "2026-12-26"
+    },
+    "aws-iam-policy-evaluation.zh.md": {
+      "src": "cloud/aws/iam/aws-iam-policy-evaluation.zh.md",
+      "articleId": "173153200",
+      "url": "https://blog.csdn.net/PhilZhou/article/details/173153200",
+      "title": "AWS IAM 权限评估全流程：从显式 Deny 到跨账号 AssumeRole",
+      "published": "2026-12-27"
     }
   }
 }

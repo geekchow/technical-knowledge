@@ -3,8 +3,8 @@
 [← 返回总索引](./README.md)
 
 > 本页由 `scripts/gen-latest.py` 生成，请勿手工编辑。
-> 生成时间：2026-12-27（HEAD `310cdd1`）
-> 📢 = 已发布到 CSDN（共 63 篇），链接指向线上文章。
+> 生成时间：2026-12-27（HEAD `b794fc7`）
+> 📢 = 已发布到 CSDN（共 64 篇），链接指向线上文章。
 
 ## 最近改动 / Recently added or updated
 
@@ -13,7 +13,7 @@
 
 | 日期 | | 文档 | 分类 | CSDN |
 |---|---|---|---|---|
-| 2026-12-27 | `NEW` | [AWS IAM 权限评估全流程：从显式 Deny 到跨账号 AssumeRole](cloud/aws/iam/aws-iam-policy-evaluation.zh.md) | Cloud / aws |  |
+| 2026-12-27 | `UPD` | [AWS IAM 权限评估全流程：从显式 Deny 到跨账号 AssumeRole](cloud/aws/iam/aws-iam-policy-evaluation.zh.md) | Cloud / aws | [📢](https://blog.csdn.net/PhilZhou/article/details/173153200) |
 | 2026-12-26 | `NEW` | [用 Bun 做进程编排：Bun.spawn、spawnSync 与子进程管理](languages/javascript/bun-process-management.zh.md) | Languages / javascript | [📢](https://blog.csdn.net/PhilZhou/article/details/173103146) |
 | 2026-12-26 | `UPD` | [Bun：把 JavaScript 工具链压缩成一个二进制](languages/javascript/bun-runtime-and-toolkit.zh.md) | Languages / javascript |  |
 | 2026-12-13 | `NEW` | [从 claude-mem 迁移到 memsearch：Claude Code 记忆插件实操记录](ai/agents/claude-mem-to-memsearch-migration.zh.md) | AI / agents |  |
@@ -26,9 +26,9 @@
 
 ### 2026-12-27 — 1 篇
 
-**Add article: AWS IAM policy evaluation, from explicit Deny to cross-account AssumeRole** (`310cdd1`)
+**IAM evaluation article: correct RCP coverage and simulator limits after AWS docs check** (`d90148f`)
 
-- `NEW` [AWS IAM 权限评估全流程：从显式 Deny 到跨账号 AssumeRole](cloud/aws/iam/aws-iam-policy-evaluation.zh.md) — *Cloud / aws*
+- `UPD` [AWS IAM 权限评估全流程：从显式 Deny 到跨账号 AssumeRole](cloud/aws/iam/aws-iam-policy-evaluation.zh.md) — *Cloud / aws* · [📢 CSDN](https://blog.csdn.net/PhilZhou/article/details/173153200)
 
 ### 2026-12-26 — 2 篇
 
@@ -150,7 +150,7 @@
 
 ### 2026-12
 
-- `2026-12-27` · **cloud** — [AWS IAM 权限评估全流程：从显式 Deny 到跨账号 AssumeRole](cloud/aws/iam/aws-iam-policy-evaluation.zh.md)
+- `2026-12-27` · **cloud** — [AWS IAM 权限评估全流程：从显式 Deny 到跨账号 AssumeRole](cloud/aws/iam/aws-iam-policy-evaluation.zh.md) · [📢 CSDN](https://blog.csdn.net/PhilZhou/article/details/173153200)
 - `2026-12-26` · **languages** — [用 Bun 做进程编排：Bun.spawn、spawnSync 与子进程管理](languages/javascript/bun-process-management.zh.md) · [📢 CSDN](https://blog.csdn.net/PhilZhou/article/details/173103146)
 - `2026-12-13` · **ai** — [memsearch 深入拆解：一段对话是怎么变成跨工具共享记忆的](ai/agents/memsearch-shared-agent-memory.zh.md) · [📢 CSDN](https://blog.csdn.net/PhilZhou/article/details/172374814)
 - `2026-12-13` · **ai** — [memsearch in Depth: How a Conversation Becomes Memory Shared Across Agent Tools](ai/agents/memsearch-shared-agent-memory.en.md)

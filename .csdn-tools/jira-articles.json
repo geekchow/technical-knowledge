@@ -74,6 +74,8 @@
       "title": "AWS IAM 权限评估全流程：从显式 Deny 到跨账号 AssumeRole",
       "articlePath": "cloud/aws/iam/aws-iam-policy-evaluation.zh.md",
       "status": "Done",
+      "articleId": "173153200",
+      "csdnUrl": "https://blog.csdn.net/PhilZhou/article/details/173153200",
       "_note": "KAN-101, KAN-102 and KAN-103 were combined into one article."
     },
     "KAN-102": {
@@ -82,6 +84,8 @@
       "title": "AWS IAM 权限评估全流程：从显式 Deny 到跨账号 AssumeRole",
       "articlePath": "cloud/aws/iam/aws-iam-policy-evaluation.zh.md",
       "status": "Done",
+      "articleId": "173153200",
+      "csdnUrl": "https://blog.csdn.net/PhilZhou/article/details/173153200",
       "_note": "Combined with KAN-101 and KAN-103."
     },
     "KAN-103": {
@@ -90,6 +94,8 @@
       "title": "AWS IAM 权限评估全流程：从显式 Deny 到跨账号 AssumeRole",
       "articlePath": "cloud/aws/iam/aws-iam-policy-evaluation.zh.md",
       "status": "Done",
+      "articleId": "173153200",
+      "csdnUrl": "https://blog.csdn.net/PhilZhou/article/details/173153200",
       "_note": "Combined with KAN-101 and KAN-102."
     }
   }
