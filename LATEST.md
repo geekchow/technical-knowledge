@@ -3,8 +3,8 @@
 [← 返回总索引](./README.md)
 
 > 本页由 `scripts/gen-latest.py` 生成，请勿手工编辑。
-> 生成时间：2026-12-27（HEAD `b794fc7`）
-> 📢 = 已发布到 CSDN（共 64 篇），链接指向线上文章。
+> 生成时间：2026-12-28（HEAD `b1a40a2`）
+> 📢 = 已发布到 CSDN（共 66 篇），链接指向线上文章。
 
 ## 最近改动 / Recently added or updated
 
@@ -13,6 +13,8 @@
 
 | 日期 | | 文档 | 分类 | CSDN |
 |---|---|---|---|---|
+| 2026-12-28 | `NEW` | [Kubernetes 蓝绿部署：一次 Service 选择器切换背后的流量机制](devops/kubernetes/release-strategies/blue-green-deployment.zh.md) | DevOps / kubernetes | [📢](https://blog.csdn.net/PhilZhou/article/details/173193778) |
+| 2026-12-28 | `NEW` | [KEDA 与 HPA：从扩缩容控制循环到事件驱动的缩容到零](devops/kubernetes/autoscaling/keda-vs-hpa.zh.md) | DevOps / kubernetes | [📢](https://blog.csdn.net/PhilZhou/article/details/173193598) |
 | 2026-12-27 | `UPD` | [AWS IAM 权限评估全流程：从显式 Deny 到跨账号 AssumeRole](cloud/aws/iam/aws-iam-policy-evaluation.zh.md) | Cloud / aws | [📢](https://blog.csdn.net/PhilZhou/article/details/173153200) |
 | 2026-12-26 | `NEW` | [用 Bun 做进程编排：Bun.spawn、spawnSync 与子进程管理](languages/javascript/bun-process-management.zh.md) | Languages / javascript | [📢](https://blog.csdn.net/PhilZhou/article/details/173103146) |
 | 2026-12-26 | `UPD` | [Bun：把 JavaScript 工具链压缩成一个二进制](languages/javascript/bun-runtime-and-toolkit.zh.md) | Languages / javascript |  |
@@ -21,8 +23,16 @@
 | 2026-12-13 | `UPD` | [memsearch 深入拆解：一段对话是怎么变成跨工具共享记忆的](ai/agents/memsearch-shared-agent-memory.zh.md) | AI / agents | [📢](https://blog.csdn.net/PhilZhou/article/details/172374814) |
 | 2026-12-13 | `UPD` | [AI Agent 记忆的 6 个层级：从 CLAUDE.md 到「统一大脑」](ai/agents/ai-agent-memory-6-levels.md) | AI / agents |  |
 | 2026-12-09 | `UPD` | [Crash course for kubernetes](devops/kubernetes/ckda/crash-course-for-kubernetes.md) | DevOps / kubernetes |  |
-| 2026-12-02 | `UPD` | [Reactive Programming with RxJS: Async as a Stream You Can Operate On](languages/javascript/reactive-programming.en.md) | Languages / javascript |  |
-| 2026-12-02 | `UPD` | [RxJS 响应式编程：把异步当成一条可以操作的流](languages/javascript/reactive-programming.zh.md) | Languages / javascript |  |
+
+### 2026-12-28 — 2 篇
+
+**Add article: Kubernetes blue/green deployment and the traffic mechanics of a Service selector switch** (`b1a40a2`)
+
+- `NEW` [Kubernetes 蓝绿部署：一次 Service 选择器切换背后的流量机制](devops/kubernetes/release-strategies/blue-green-deployment.zh.md) — *DevOps / kubernetes* · [📢 CSDN](https://blog.csdn.net/PhilZhou/article/details/173193778)
+
+**Add article: KEDA vs HPA, from the HPA control loop to event-driven scale-to-zero** (`6593517`)
+
+- `NEW` [KEDA 与 HPA：从扩缩容控制循环到事件驱动的缩容到零](devops/kubernetes/autoscaling/keda-vs-hpa.zh.md) — *DevOps / kubernetes* · [📢 CSDN](https://blog.csdn.net/PhilZhou/article/details/173193598)
 
 ### 2026-12-27 — 1 篇
 
@@ -129,20 +139,15 @@
 
 - `UPD` [从 PV 操作、管程到现代 Java 并发](languages/java/semaphores-and-monitors-in-java.zh.md) — *Languages / java* · [📢 CSDN](https://blog.csdn.net/PhilZhou/article/details/167175090)
 
-### 2026-10-22 — 3 篇
+### 2026-10-22 — 1 篇
 
 **Add bilingual article: integrating Swagger/OpenAPI into Spring Boot with springdoc** (`658d65d`)
 
 - `NEW` [Spring Boot: Integrating Swagger / OpenAPI With springdoc-openapi](languages/java/springboot/springboot-openapi-swagger.en.md) — *Languages / java* · [📢 CSDN](https://blog.csdn.net/PhilZhou/article/details/168758708)
-- `NEW` [Spring Boot 集成 Swagger / OpenAPI：用 springdoc-openapi 生成接口文档](languages/java/springboot/springboot-openapi-swagger.zh.md) — *Languages / java* · [📢 CSDN](https://blog.csdn.net/PhilZhou/article/details/168758658)
 
-**Add aws-lambda-guide to the companion repo index** (`4b072f5`)
+*另有 136 条更早的改动未列出（见下方完整目录）。*
 
-- `UPD` [技术讲解仓库链接索引 (Technical Explanation Repos)](technical-repos.md) — *Root*
-
-*另有 134 条更早的改动未列出（见下方完整目录）。*
-
-## 全部文章 · 按加入时间 / All articles by date added（共 298 篇）
+## 全部文章 · 按加入时间 / All articles by date added（共 300 篇）
 
 回答「这篇是什么时候写的」。日期取自该文件**首次进入 git 历史**的提交
 （经 `--follow` 追踪重命名），因此仅被目录重组移动过的文件仍保留原始日期。
@@ -150,6 +155,8 @@
 
 ### 2026-12
 
+- `2026-12-28` · **devops** — [Kubernetes 蓝绿部署：一次 Service 选择器切换背后的流量机制](devops/kubernetes/release-strategies/blue-green-deployment.zh.md) · [📢 CSDN](https://blog.csdn.net/PhilZhou/article/details/173193778)
+- `2026-12-28` · **devops** — [KEDA 与 HPA：从扩缩容控制循环到事件驱动的缩容到零](devops/kubernetes/autoscaling/keda-vs-hpa.zh.md) · [📢 CSDN](https://blog.csdn.net/PhilZhou/article/details/173193598)
 - `2026-12-27` · **cloud** — [AWS IAM 权限评估全流程：从显式 Deny 到跨账号 AssumeRole](cloud/aws/iam/aws-iam-policy-evaluation.zh.md) · [📢 CSDN](https://blog.csdn.net/PhilZhou/article/details/173153200)
 - `2026-12-26` · **languages** — [用 Bun 做进程编排：Bun.spawn、spawnSync 与子进程管理](languages/javascript/bun-process-management.zh.md) · [📢 CSDN](https://blog.csdn.net/PhilZhou/article/details/173103146)
 - `2026-12-13` · **ai** — [memsearch 深入拆解：一段对话是怎么变成跨工具共享记忆的](ai/agents/memsearch-shared-agent-memory.zh.md) · [📢 CSDN](https://blog.csdn.net/PhilZhou/article/details/172374814)

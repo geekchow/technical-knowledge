@@ -301,6 +301,20 @@
       "url": "https://blog.csdn.net/PhilZhou/article/details/173153200",
       "title": "AWS IAM 权限评估全流程：从显式 Deny 到跨账号 AssumeRole",
       "published": "2026-12-27"
+    },
+    "keda-vs-hpa.zh.md": {
+      "src": "devops/kubernetes/autoscaling/keda-vs-hpa.zh.md",
+      "articleId": "173193598",
+      "url": "https://blog.csdn.net/PhilZhou/article/details/173193598",
+      "title": "KEDA 与 HPA：从扩缩容控制循环到事件驱动的缩容到零",
+      "published": "2026-12-28"
+    },
+    "blue-green-deployment.zh.md": {
+      "src": "devops/kubernetes/release-strategies/blue-green-deployment.zh.md",
+      "articleId": "173193778",
+      "url": "https://blog.csdn.net/PhilZhou/article/details/173193778",
+      "title": "Kubernetes 蓝绿部署：一次 Service 选择器切换背后的流量机制",
+      "published": "2026-12-28"
     }
   }
 }

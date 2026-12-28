@@ -103,14 +103,18 @@
       "summary": "KEDA vs HPA",
       "title": "KEDA 与 HPA：从扩缩容控制循环到事件驱动的缩容到零",
       "articlePath": "devops/kubernetes/autoscaling/keda-vs-hpa.zh.md",
-      "status": "In Progress"
+      "status": "Done",
+      "articleId": "173193598",
+      "csdnUrl": "https://blog.csdn.net/PhilZhou/article/details/173193598"
     },
     "KAN-126": {
       "jiraId": "KAN-126",
       "summary": "Blue/green deployment",
       "title": "Kubernetes 蓝绿部署：一次 Service 选择器切换背后的流量机制",
       "articlePath": "devops/kubernetes/release-strategies/blue-green-deployment.zh.md",
-      "status": "In Progress"
+      "status": "Done",
+      "articleId": "173193778",
+      "csdnUrl": "https://blog.csdn.net/PhilZhou/article/details/173193778"
     }
   }
 }
