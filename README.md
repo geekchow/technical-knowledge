@@ -12,7 +12,7 @@ article that references them.
 |---|---|
 | [AI](./ai/) | LLM fundamentals, Transformer & attention internals, inference, agent harness, Claude Code, prompting, agents, model routing — 94 articles |
 | [Cloud](./cloud/) | AWS services — EKS, networking, DynamoDB, Lambda, IAM/KMS, CloudHSM — 15 articles |
-| [DevOps](./devops/) | CI/CD, Jenkins, Kubernetes, DNS, Linux, shell, observability — 60 articles |
+| [DevOps](./devops/) | CI/CD, Jenkins, Kubernetes, DNS, Linux, shell, observability — 61 articles |
 | [Languages](./languages/) | Java, Python, JavaScript and programming paradigms — 38 articles |
 | [Mobile](./mobile/) | iOS and Android build, packaging, CloudKit and App Store review — 18 articles |
 | [Web](./web/) | Front-end frameworks and markup — 3 articles |
@@ -284,6 +284,10 @@ _CI/CD, Jenkins, Kubernetes, DNS, Linux, shell, observability_
 **Kubernetes › Experience**
 
 - [ssl protocol conflict](devops/kubernetes/experience/ssl-protocol-conflict.md)
+
+**Kubernetes › Release Strategies**
+
+- [Kubernetes 蓝绿部署：一次 Service 选择器切换背后的流量机制](devops/kubernetes/release-strategies/blue-green-deployment.zh.md)
 
 **Linux**
 

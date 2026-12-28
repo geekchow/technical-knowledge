@@ -66,6 +66,10 @@ CI/CD, Jenkins, Kubernetes, DNS, Linux, shell, observability.
 
 - [ssl protocol conflict](kubernetes/experience/ssl-protocol-conflict.md)
 
+**Kubernetes › Release Strategies**
+
+- [Kubernetes 蓝绿部署：一次 Service 选择器切换背后的流量机制](kubernetes/release-strategies/blue-green-deployment.zh.md)
+
 **Linux**
 
 - [Understanding GID in Linux](linux/Linux-GID.md)
