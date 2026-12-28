@@ -97,6 +97,13 @@
       "articleId": "173153200",
       "csdnUrl": "https://blog.csdn.net/PhilZhou/article/details/173153200",
       "_note": "Combined with KAN-101 and KAN-102."
+    },
+    "KAN-124": {
+      "jiraId": "KAN-124",
+      "summary": "KEDA vs HPA",
+      "title": "KEDA 与 HPA：从扩缩容控制循环到事件驱动的缩容到零",
+      "articlePath": "devops/kubernetes/autoscaling/keda-vs-hpa.zh.md",
+      "status": "In Progress"
     }
   }
 }

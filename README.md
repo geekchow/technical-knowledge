@@ -12,7 +12,7 @@ article that references them.
 |---|---|
 | [AI](./ai/) | LLM fundamentals, Transformer & attention internals, inference, agent harness, Claude Code, prompting, agents, model routing — 94 articles |
 | [Cloud](./cloud/) | AWS services — EKS, networking, DynamoDB, Lambda, IAM/KMS, CloudHSM — 15 articles |
-| [DevOps](./devops/) | CI/CD, Jenkins, Kubernetes, DNS, Linux, shell, observability — 59 articles |
+| [DevOps](./devops/) | CI/CD, Jenkins, Kubernetes, DNS, Linux, shell, observability — 60 articles |
 | [Languages](./languages/) | Java, Python, JavaScript and programming paradigms — 38 articles |
 | [Mobile](./mobile/) | iOS and Android build, packaging, CloudKit and App Store review — 18 articles |
 | [Web](./web/) | Front-end frameworks and markup — 3 articles |
@@ -251,6 +251,10 @@ _CI/CD, Jenkins, Kubernetes, DNS, Linux, shell, observability_
 **Jenkins › Docker**
 
 - [Run jenkins master on docker](devops/jenkins/docker/start-from-docker.md)
+
+**Kubernetes › Autoscaling**
+
+- [KEDA 与 HPA：从扩缩容控制循环到事件驱动的缩容到零](devops/kubernetes/autoscaling/keda-vs-hpa.zh.md)
 
 **Kubernetes › CKDA**
 

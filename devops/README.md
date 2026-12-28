@@ -33,6 +33,10 @@ CI/CD, Jenkins, Kubernetes, DNS, Linux, shell, observability.
 
 - [Run jenkins master on docker](jenkins/docker/start-from-docker.md)
 
+**Kubernetes › Autoscaling**
+
+- [KEDA 与 HPA：从扩缩容控制循环到事件驱动的缩容到零](kubernetes/autoscaling/keda-vs-hpa.zh.md)
+
 **Kubernetes › CKDA**
 
 - [Pod and Config](kubernetes/ckda/Config-for-Pod.md)
