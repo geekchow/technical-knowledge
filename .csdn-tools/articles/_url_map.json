@@ -315,6 +315,20 @@
       "url": "https://blog.csdn.net/PhilZhou/article/details/173193778",
       "title": "Kubernetes 蓝绿部署：一次 Service 选择器切换背后的流量机制",
       "published": "2026-12-28"
+    },
+    "eks-iam-and-kubernetes-rbac.zh.md": {
+      "src": "cloud/aws/eks/eks-iam-and-kubernetes-rbac.zh.md",
+      "articleId": "173230696",
+      "url": "https://blog.csdn.net/PhilZhou/article/details/173230696",
+      "title": "EKS 访问控制：IAM 与 Kubernetes RBAC 的双层授权",
+      "published": "2026-12-29"
+    },
+    "vpc-egress-design.zh.md": {
+      "src": "cloud/aws/networking/vpc-egress-design.zh.md",
+      "articleId": "173230818",
+      "url": "https://blog.csdn.net/PhilZhou/article/details/173230818",
+      "title": "AWS VPC 出站流量设计：NAT Gateway、Egress-Only IGW 与集中式出口 VPC",
+      "published": "2026-12-29"
     }
   }
 }
