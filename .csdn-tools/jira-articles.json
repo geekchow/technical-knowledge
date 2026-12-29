@@ -115,6 +115,13 @@
       "status": "Done",
       "articleId": "173193778",
       "csdnUrl": "https://blog.csdn.net/PhilZhou/article/details/173193778"
+    },
+    "KAN-134": {
+      "jiraId": "KAN-134",
+      "summary": "Kubernetes RBAC",
+      "title": "EKS 访问控制：IAM 与 Kubernetes RBAC 的双层授权",
+      "articlePath": "cloud/aws/eks/eks-iam-and-kubernetes-rbac.zh.md",
+      "status": "In Progress"
     }
   }
 }

@@ -27,6 +27,7 @@ AWS services — EKS, networking, DynamoDB, Lambda, IAM/KMS.
 - [AWS EKS Add-ons Explained](aws/eks/aws-eks-addon.md)
 - [What is AWS EKS?](aws/eks/AWS-EKS.md)
 - [ECS vs EKS](aws/eks/ECS-vs-EKS.md)
+- [EKS 访问控制：IAM 与 Kubernetes RBAC 的双层授权](aws/eks/eks-iam-and-kubernetes-rbac.zh.md)
 
 **AWS › IAM**
 

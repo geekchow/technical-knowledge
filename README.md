@@ -11,7 +11,7 @@ article that references them.
 | Category | Contents |
 |---|---|
 | [AI](./ai/) | LLM fundamentals, Transformer & attention internals, inference, agent harness, Claude Code, prompting, agents, model routing — 94 articles |
-| [Cloud](./cloud/) | AWS services — EKS, networking, DynamoDB, Lambda, IAM/KMS, CloudHSM — 15 articles |
+| [Cloud](./cloud/) | AWS services — EKS, networking, DynamoDB, Lambda, IAM/KMS, CloudHSM — 16 articles |
 | [DevOps](./devops/) | CI/CD, Jenkins, Kubernetes, DNS, Linux, shell, observability — 61 articles |
 | [Languages](./languages/) | Java, Python, JavaScript and programming paradigms — 38 articles |
 | [Mobile](./mobile/) | iOS and Android build, packaging, CloudKit and App Store review — 18 articles |
@@ -190,6 +190,7 @@ _AWS services — EKS, networking, DynamoDB, Lambda, IAM/KMS_
 - [AWS EKS Add-ons Explained](cloud/aws/eks/aws-eks-addon.md)
 - [What is AWS EKS?](cloud/aws/eks/AWS-EKS.md)
 - [ECS vs EKS](cloud/aws/eks/ECS-vs-EKS.md)
+- [EKS 访问控制：IAM 与 Kubernetes RBAC 的双层授权](cloud/aws/eks/eks-iam-and-kubernetes-rbac.zh.md)
 
 **AWS › IAM**
 
