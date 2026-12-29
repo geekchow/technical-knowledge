@@ -122,6 +122,13 @@
       "title": "EKS 访问控制：IAM 与 Kubernetes RBAC 的双层授权",
       "articlePath": "cloud/aws/eks/eks-iam-and-kubernetes-rbac.zh.md",
       "status": "In Progress"
+    },
+    "KAN-150": {
+      "jiraId": "KAN-150",
+      "summary": "VPC Egress",
+      "title": "AWS VPC 出站流量设计：NAT Gateway、Egress-Only IGW 与集中式出口 VPC",
+      "articlePath": "cloud/aws/networking/vpc-egress-design.zh.md",
+      "status": "In Progress"
     }
   }
 }

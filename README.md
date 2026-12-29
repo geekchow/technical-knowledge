@@ -11,7 +11,7 @@ article that references them.
 | Category | Contents |
 |---|---|
 | [AI](./ai/) | LLM fundamentals, Transformer & attention internals, inference, agent harness, Claude Code, prompting, agents, model routing — 94 articles |
-| [Cloud](./cloud/) | AWS services — EKS, networking, DynamoDB, Lambda, IAM/KMS, CloudHSM — 16 articles |
+| [Cloud](./cloud/) | AWS services — EKS, networking, DynamoDB, Lambda, IAM/KMS, CloudHSM — 17 articles |
 | [DevOps](./devops/) | CI/CD, Jenkins, Kubernetes, DNS, Linux, shell, observability — 61 articles |
 | [Languages](./languages/) | Java, Python, JavaScript and programming paradigms — 38 articles |
 | [Mobile](./mobile/) | iOS and Android build, packaging, CloudKit and App Store review — 18 articles |
@@ -211,6 +211,7 @@ _AWS services — EKS, networking, DynamoDB, Lambda, IAM/KMS_
 - [A Practical Tour of AWS Networking: VPCs, Subnets, Gateways, and More](cloud/aws/networking/AWS-Network.md)
 - [用 Internet Gateway 和公网 ALB 把私有子网里的服务暴露给公网用户](cloud/aws/networking/public-alb-with-private-subnets.zh.md) · [Exposing a Service in Private Subnets Through an Internet Gateway and a Public ALB](cloud/aws/networking/public-alb-with-private-subnets.en.md)
 - [OSI 7-Layer Model in the Context of AWS](cloud/aws/networking/network-layer.md)
+- [AWS VPC 出站流量设计：NAT Gateway、Egress-Only IGW 与集中式出口 VPC](cloud/aws/networking/vpc-egress-design.zh.md)
 
 **AWS › Step Functions**
 
