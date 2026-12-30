@@ -287,6 +287,10 @@ _CI/CD, Jenkins, Kubernetes, DNS, Linux, shell, observability_
 
 - [ssl protocol conflict](devops/kubernetes/experience/ssl-protocol-conflict.md)
 
+**Kubernetes › Ingress**
+
+- [EKS 两层入口：用一个 ALB 汇聚流量到 ingress-nginx](devops/kubernetes/ingress/alb-to-ingress-nginx-fan-in.zh.md)
+
 **Kubernetes › Release Strategies**
 
 - [Kubernetes 蓝绿部署：一次 Service 选择器切换背后的流量机制](devops/kubernetes/release-strategies/blue-green-deployment.zh.md)

@@ -133,6 +133,13 @@
       "status": "Done",
       "articleId": "173230818",
       "csdnUrl": "https://blog.csdn.net/PhilZhou/article/details/173230818"
+    },
+    "KAN-127": {
+      "jiraId": "KAN-127",
+      "summary": "Nginx-Controller",
+      "title": "EKS 两层入口：用一个 ALB 汇聚流量到 ingress-nginx",
+      "articlePath": "devops/kubernetes/ingress/alb-to-ingress-nginx-fan-in.zh.md",
+      "status": "In Progress"
     }
   }
 }
