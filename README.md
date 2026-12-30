@@ -212,6 +212,7 @@ _AWS services — EKS, networking, DynamoDB, Lambda, IAM/KMS_
 - [用 Internet Gateway 和公网 ALB 把私有子网里的服务暴露给公网用户](cloud/aws/networking/public-alb-with-private-subnets.zh.md) · [Exposing a Service in Private Subnets Through an Internet Gateway and a Public ALB](cloud/aws/networking/public-alb-with-private-subnets.en.md)
 - [OSI 7-Layer Model in the Context of AWS](cloud/aws/networking/network-layer.md)
 - [AWS VPC 出站流量设计：NAT Gateway、Egress-Only IGW 与集中式出口 VPC](cloud/aws/networking/vpc-egress-design.zh.md)
+- [AWS VPC DNS 解析：Route 53 Resolver 与多账号混合云 DNS 架构](cloud/aws/networking/route53-resolver.zh.md)
 
 **AWS › Step Functions**
 
