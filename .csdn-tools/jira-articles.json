@@ -139,14 +139,18 @@
       "summary": "Nginx-Controller",
       "title": "EKS 两层入口：用一个 ALB 汇聚流量到 ingress-nginx",
       "articlePath": "devops/kubernetes/ingress/alb-to-ingress-nginx-fan-in.zh.md",
-      "status": "In Progress"
+      "status": "Done",
+      "articleId": "173280226",
+      "csdnUrl": "https://blog.csdn.net/PhilZhou/article/details/173280226"
     },
     "KAN-128": {
       "jiraId": "KAN-128",
       "summary": "VPC DNS Resolver",
       "title": "AWS VPC DNS 解析：Route 53 Resolver 与多账号混合云 DNS 架构",
       "articlePath": "cloud/aws/networking/route53-resolver.zh.md",
-      "status": "In Progress"
+      "status": "Done",
+      "articleId": "173280329",
+      "csdnUrl": "https://blog.csdn.net/PhilZhou/article/details/173280329"
     }
   }
 }

@@ -329,6 +329,20 @@
       "url": "https://blog.csdn.net/PhilZhou/article/details/173230818",
       "title": "AWS VPC 出站流量设计：NAT Gateway、Egress-Only IGW 与集中式出口 VPC",
       "published": "2026-12-29"
+    },
+    "alb-to-ingress-nginx-fan-in.zh.md": {
+      "src": "devops/kubernetes/ingress/alb-to-ingress-nginx-fan-in.zh.md",
+      "articleId": "173280226",
+      "url": "https://blog.csdn.net/PhilZhou/article/details/173280226",
+      "title": "EKS 两层入口：用一个 ALB 汇聚流量到 ingress-nginx",
+      "published": "2026-12-30"
+    },
+    "route53-resolver.zh.md": {
+      "src": "cloud/aws/networking/route53-resolver.zh.md",
+      "articleId": "173280329",
+      "url": "https://blog.csdn.net/PhilZhou/article/details/173280329",
+      "title": "AWS VPC DNS 解析：Route 53 Resolver 与多账号混合云 DNS 架构",
+      "published": "2026-12-30"
     }
   }
 }

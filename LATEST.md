@@ -3,8 +3,8 @@
 [← 返回总索引](./README.md)
 
 > 本页由 `scripts/gen-latest.py` 生成，请勿手工编辑。
-> 生成时间：2026-12-29（HEAD `4d2a726`）
-> 📢 = 已发布到 CSDN（共 68 篇），链接指向线上文章。
+> 生成时间：2026-12-30（HEAD `a181c9f`）
+> 📢 = 已发布到 CSDN（共 70 篇），链接指向线上文章。
 
 ## 最近改动 / Recently added or updated
 
@@ -13,6 +13,8 @@
 
 | 日期 | | 文档 | 分类 | CSDN |
 |---|---|---|---|---|
+| 2026-12-30 | `NEW` | [AWS VPC DNS 解析：Route 53 Resolver 与多账号混合云 DNS 架构](cloud/aws/networking/route53-resolver.zh.md) | Cloud / aws | [📢](https://blog.csdn.net/PhilZhou/article/details/173280329) |
+| 2026-12-30 | `NEW` | [EKS 两层入口：用一个 ALB 汇聚流量到 ingress-nginx](devops/kubernetes/ingress/alb-to-ingress-nginx-fan-in.zh.md) | DevOps / kubernetes | [📢](https://blog.csdn.net/PhilZhou/article/details/173280226) |
 | 2026-12-29 | `NEW` | [AWS VPC 出站流量设计：NAT Gateway、Egress-Only IGW 与集中式出口 VPC](cloud/aws/networking/vpc-egress-design.zh.md) | Cloud / aws | [📢](https://blog.csdn.net/PhilZhou/article/details/173230818) |
 | 2026-12-29 | `NEW` | [EKS 访问控制：IAM 与 Kubernetes RBAC 的双层授权](cloud/aws/eks/eks-iam-and-kubernetes-rbac.zh.md) | Cloud / aws | [📢](https://blog.csdn.net/PhilZhou/article/details/173230696) |
 | 2026-12-28 | `NEW` | [Kubernetes 蓝绿部署：一次 Service 选择器切换背后的流量机制](devops/kubernetes/release-strategies/blue-green-deployment.zh.md) | DevOps / kubernetes | [📢](https://blog.csdn.net/PhilZhou/article/details/173193778) |
@@ -21,8 +23,16 @@
 | 2026-12-26 | `NEW` | [用 Bun 做进程编排：Bun.spawn、spawnSync 与子进程管理](languages/javascript/bun-process-management.zh.md) | Languages / javascript | [📢](https://blog.csdn.net/PhilZhou/article/details/173103146) |
 | 2026-12-26 | `UPD` | [Bun：把 JavaScript 工具链压缩成一个二进制](languages/javascript/bun-runtime-and-toolkit.zh.md) | Languages / javascript |  |
 | 2026-12-13 | `NEW` | [从 claude-mem 迁移到 memsearch：Claude Code 记忆插件实操记录](ai/agents/claude-mem-to-memsearch-migration.zh.md) | AI / agents |  |
-| 2026-12-13 | `NEW` | [memsearch in Depth: How a Conversation Becomes Memory Shared Across Agent Tools](ai/agents/memsearch-shared-agent-memory.en.md) | AI / agents |  |
-| 2026-12-13 | `UPD` | [memsearch 深入拆解：一段对话是怎么变成跨工具共享记忆的](ai/agents/memsearch-shared-agent-memory.zh.md) | AI / agents | [📢](https://blog.csdn.net/PhilZhou/article/details/172374814) |
+
+### 2026-12-30 — 2 篇
+
+**Add article: VPC DNS with Route 53 Resolver, endpoints and multi-account rule sharing** (`a181c9f`)
+
+- `NEW` [AWS VPC DNS 解析：Route 53 Resolver 与多账号混合云 DNS 架构](cloud/aws/networking/route53-resolver.zh.md) — *Cloud / aws* · [📢 CSDN](https://blog.csdn.net/PhilZhou/article/details/173280329)
+
+**Add article: EKS two-tier ingress, fanning one ALB into ingress-nginx** (`d1c06ec`)
+
+- `NEW` [EKS 两层入口：用一个 ALB 汇聚流量到 ingress-nginx](devops/kubernetes/ingress/alb-to-ingress-nginx-fan-in.zh.md) — *DevOps / kubernetes* · [📢 CSDN](https://blog.csdn.net/PhilZhou/article/details/173280226)
 
 ### 2026-12-29 — 2 篇
 
@@ -137,17 +147,15 @@
 - `NEW` [Inspecting an iOS App's Network Traffic: Instruments, Proxyman, mitmproxy, Pulse and More](mobile/ios/inspect-ios-network-traffic.en.md) — *Mobile / ios* · [📢 CSDN](https://blog.csdn.net/PhilZhou/article/details/172320255)
 - `NEW` [iOS App 网络抓包全指南：Instruments、Proxyman、mitmproxy、Pulse 怎么选](mobile/ios/inspect-ios-network-traffic.zh.md) — *Mobile / ios* · [📢 CSDN](https://blog.csdn.net/PhilZhou/article/details/169231342)
 
-### 2026-10-25 — 3 篇
+### 2026-10-25 — 1 篇
 
 **Add EN version of monitor implementation article, publish both to CSDN** (`be05453`)
 
 - `NEW` [How Monitors Are Implemented: From the OS Kernel to the HotSpot ObjectMonitor](languages/java/monitor-implementation-os-and-hotspot.en.md) — *Languages / java* · [📢 CSDN](https://blog.csdn.net/PhilZhou/article/details/169058025)
-- `UPD` [管程是怎么实现的：从操作系统内核到 HotSpot 对象监视器](languages/java/monitor-implementation-os-and-hotspot.zh.md) — *Languages / java* · [📢 CSDN](https://blog.csdn.net/PhilZhou/article/details/169057877)
-- `UPD` [From PV Operations and Monitors to Modern Java Concurrency](languages/java/semaphores-and-monitors-in-java.en.md) — *Languages / java* · [📢 CSDN](https://blog.csdn.net/PhilZhou/article/details/167175108)
 
-*另有 138 条更早的改动未列出（见下方完整目录）。*
+*另有 140 条更早的改动未列出（见下方完整目录）。*
 
-## 全部文章 · 按加入时间 / All articles by date added（共 302 篇）
+## 全部文章 · 按加入时间 / All articles by date added（共 304 篇）
 
 回答「这篇是什么时候写的」。日期取自该文件**首次进入 git 历史**的提交
 （经 `--follow` 追踪重命名），因此仅被目录重组移动过的文件仍保留原始日期。
@@ -155,6 +163,8 @@
 
 ### 2026-12
 
+- `2026-12-30` · **devops** — [EKS 两层入口：用一个 ALB 汇聚流量到 ingress-nginx](devops/kubernetes/ingress/alb-to-ingress-nginx-fan-in.zh.md) · [📢 CSDN](https://blog.csdn.net/PhilZhou/article/details/173280226)
+- `2026-12-30` · **cloud** — [AWS VPC DNS 解析：Route 53 Resolver 与多账号混合云 DNS 架构](cloud/aws/networking/route53-resolver.zh.md) · [📢 CSDN](https://blog.csdn.net/PhilZhou/article/details/173280329)
 - `2026-12-29` · **cloud** — [AWS VPC 出站流量设计：NAT Gateway、Egress-Only IGW 与集中式出口 VPC](cloud/aws/networking/vpc-egress-design.zh.md) · [📢 CSDN](https://blog.csdn.net/PhilZhou/article/details/173230818)
 - `2026-12-29` · **cloud** — [EKS 访问控制：IAM 与 Kubernetes RBAC 的双层授权](cloud/aws/eks/eks-iam-and-kubernetes-rbac.zh.md) · [📢 CSDN](https://blog.csdn.net/PhilZhou/article/details/173230696)
 - `2026-12-28` · **devops** — [Kubernetes 蓝绿部署：一次 Service 选择器切换背后的流量机制](devops/kubernetes/release-strategies/blue-green-deployment.zh.md) · [📢 CSDN](https://blog.csdn.net/PhilZhou/article/details/173193778)
