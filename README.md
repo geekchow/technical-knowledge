@@ -10,7 +10,7 @@ article that references them.
 
 | Category | Contents |
 |---|---|
-| [AI](./ai/) | LLM fundamentals, Transformer & attention internals, inference, agent harness, Claude Code, prompting, agents, model routing — 97 articles |
+| [AI](./ai/) | LLM fundamentals, Transformer & attention internals, inference, agent harness, Claude Code, prompting, agents, model routing — 98 articles |
 | [Cloud](./cloud/) | AWS services — EKS, networking, DynamoDB, Lambda, IAM/KMS, CloudHSM — 17 articles |
 | [DevOps](./devops/) | CI/CD, Jenkins, Kubernetes, DNS, Linux, shell, observability — 62 articles |
 | [Languages](./languages/) | Java, Python, JavaScript and programming paradigms — 38 articles |
@@ -42,6 +42,7 @@ _LLM fundamentals & inference, Claude Code, prompting, agents, model routing_
 - [memsearch 深入拆解：一段对话是怎么变成跨工具共享记忆的](ai/agents/memsearch-shared-agent-memory.zh.md)
 - [memsearch in Depth: How a Conversation Becomes Memory Shared Across Agent Tools](ai/agents/memsearch-shared-agent-memory.en.md)
 - ["20 AI Agent Concepts to Learn in 2027": A Fact-Checked Review](ai/agents/ai-agent-concepts-20-review.en.md)
+- ["Harness, Loops and Graphs": What the Viral Agent-Architecture Post Says, and What's Worth Keeping](ai/agents/harness-loops-graphs-review.en.md)
 - [从 claude-mem 迁移到 memsearch：Claude Code 记忆插件实操记录](ai/agents/claude-mem-to-memsearch-migration.zh.md)
 - [Build an AI Assistant with LangGraph, Vercel, and Next.js: Use Gmail as a Tool Securely](ai/agents/Build-an-AI-Assistant-with-LangGraph-Vercel-and-Next.js-Use-Gmail-as-a-Tool-Securely.md)
 
