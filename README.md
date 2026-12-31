@@ -10,7 +10,7 @@ article that references them.
 
 | Category | Contents |
 |---|---|
-| [AI](./ai/) | LLM fundamentals, Transformer & attention internals, inference, agent harness, Claude Code, prompting, agents, model routing — 95 articles |
+| [AI](./ai/) | LLM fundamentals, Transformer & attention internals, inference, agent harness, Claude Code, prompting, agents, model routing — 96 articles |
 | [Cloud](./cloud/) | AWS services — EKS, networking, DynamoDB, Lambda, IAM/KMS, CloudHSM — 17 articles |
 | [DevOps](./devops/) | CI/CD, Jenkins, Kubernetes, DNS, Linux, shell, observability — 62 articles |
 | [Languages](./languages/) | Java, Python, JavaScript and programming paradigms — 38 articles |
@@ -64,6 +64,7 @@ _LLM fundamentals & inference, Claude Code, prompting, agents, model routing_
 - [AI 核心概念梳理：LLM / Prompt / Agent / RAG / MCP / Skill / Context / Harness](ai/concepts/AI核心概念梳理-LLM-Prompt-Agent-RAG-MCP-Skill-Context-Harness.md)
 - [LLM 量化版本 是什么版本](ai/concepts/LLM-量化版本-是什么版本.md)
 - [为什么大量公司上了 RAG，却很少真正做成？](ai/concepts/why-rag-projects-fail.zh.md) · [Why So Many Companies Adopt RAG, and So Few Actually Succeed](ai/concepts/why-rag-projects-fail.en.md)
+- [LightRAG 原理：用知识图谱和双层检索补上向量 RAG 的短板](ai/concepts/lightrag-graph-rag.zh.md)
 
 **DeepSeek Harness** — 十二篇中文系列，见 [series index](ai/deepseek-harness/index.md)
 
