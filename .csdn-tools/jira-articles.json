@@ -157,7 +157,9 @@
       "summary": "Telemetry",
       "title": "OpenTelemetry 原理：一条 Trace 如何从 SDK 穿过 Collector 到达后端",
       "articlePath": "devops/observability/opentelemetry-mechanics.zh.md",
-      "status": "In Progress"
+      "status": "Done",
+      "articleId": "173329790",
+      "csdnUrl": "https://blog.csdn.net/PhilZhou/article/details/173329790"
     },
     "KAN-137": {
       "jiraId": "KAN-137",

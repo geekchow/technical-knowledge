@@ -343,6 +343,13 @@
       "url": "https://blog.csdn.net/PhilZhou/article/details/173280329",
       "title": "AWS VPC DNS 解析：Route 53 Resolver 与多账号混合云 DNS 架构",
       "published": "2026-12-30"
+    },
+    "opentelemetry-mechanics.zh.md": {
+      "src": "devops/observability/opentelemetry-mechanics.zh.md",
+      "articleId": "173329790",
+      "url": "https://blog.csdn.net/PhilZhou/article/details/173329790",
+      "title": "OpenTelemetry 原理：一条 Trace 如何从 SDK 穿过 Collector 到达后端",
+      "published": "2026-12-31"
     }
   }
 }
