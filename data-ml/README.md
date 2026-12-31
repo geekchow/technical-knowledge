@@ -17,6 +17,7 @@ Data preparation, notebooks, deep learning, local LLMs.
 **Deep Learning**
 
 - [What’s the difference between CNN and RNN?](deep-learning/CNN-vs-RNN.md)
+- [Karpathy 的七层阶梯：从 94 行自动求导到彻夜跑实验的 Agent](deep-learning/karpathy-learning-path.zh.md)
 
 **LLaMA**
 

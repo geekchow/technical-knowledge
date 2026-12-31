@@ -16,7 +16,7 @@ article that references them.
 | [Languages](./languages/) | Java, Python, JavaScript and programming paradigms — 38 articles |
 | [Mobile](./mobile/) | iOS and Android build, packaging, CloudKit and App Store review — 18 articles |
 | [Web](./web/) | Front-end frameworks and markup — 3 articles |
-| [Data & ML](./data-ml/) | Data preparation, notebooks, deep learning, local LLMs — 19 articles |
+| [Data & ML](./data-ml/) | Data preparation, notebooks, deep learning, local LLMs — 20 articles |
 | [Security](./security/) | TLS/HTTPS, authentication, mobile app hardening — 10 articles |
 | [Tools](./tools/) | Docker, Git, VS Code and self-hosted services — 10 articles |
 
@@ -501,6 +501,7 @@ _Data preparation, notebooks, deep learning, local LLMs_
 **Deep Learning**
 
 - [What’s the difference between CNN and RNN?](data-ml/deep-learning/CNN-vs-RNN.md)
+- [Karpathy 的七层阶梯：从 94 行自动求导到彻夜跑实验的 Agent](data-ml/deep-learning/karpathy-learning-path.zh.md)
 
 **LLaMA**
 
