@@ -3,7 +3,7 @@
 [← 返回总索引](./README.md)
 
 > 本页由 `scripts/gen-latest.py` 生成，请勿手工编辑。
-> 生成时间：2026-12-31（HEAD `37b455f`）
+> 生成时间：2026-12-31（HEAD `070d6a3`）
 > 📢 = 已发布到 CSDN（共 72 篇），链接指向线上文章。
 
 ## 最近改动 / Recently added or updated
@@ -13,6 +13,7 @@
 
 | 日期 | | 文档 | 分类 | CSDN |
 |---|---|---|---|---|
+| 2026-12-31 | `NEW` | [Karpathy 的七层阶梯：从 94 行自动求导到彻夜跑实验的 Agent](data-ml/deep-learning/karpathy-learning-path.zh.md) | Data & ML / deep-learning |  |
 | 2026-12-31 | `NEW` | [LightRAG 原理：用知识图谱和双层检索补上向量 RAG 的短板](ai/concepts/lightrag-graph-rag.zh.md) | AI / concepts | [📢](https://blog.csdn.net/PhilZhou/article/details/173330010) |
 | 2026-12-31 | `NEW` | [OpenTelemetry 原理：一条 Trace 如何从 SDK 穿过 Collector 到达后端](devops/observability/opentelemetry-mechanics.zh.md) | DevOps / observability | [📢](https://blog.csdn.net/PhilZhou/article/details/173329790) |
 | 2026-12-30 | `NEW` | [从 Prompt 到 Graph：Agent、Loop、Graph 的演进与设计原则](ai/claude-code/agent-loops-graphs.zh.md) | AI / claude-code |  |
@@ -22,9 +23,12 @@
 | 2026-12-29 | `NEW` | [EKS 访问控制：IAM 与 Kubernetes RBAC 的双层授权](cloud/aws/eks/eks-iam-and-kubernetes-rbac.zh.md) | Cloud / aws | [📢](https://blog.csdn.net/PhilZhou/article/details/173230696) |
 | 2026-12-28 | `NEW` | [Kubernetes 蓝绿部署：一次 Service 选择器切换背后的流量机制](devops/kubernetes/release-strategies/blue-green-deployment.zh.md) | DevOps / kubernetes | [📢](https://blog.csdn.net/PhilZhou/article/details/173193778) |
 | 2026-12-28 | `NEW` | [KEDA 与 HPA：从扩缩容控制循环到事件驱动的缩容到零](devops/kubernetes/autoscaling/keda-vs-hpa.zh.md) | DevOps / kubernetes | [📢](https://blog.csdn.net/PhilZhou/article/details/173193598) |
-| 2026-12-27 | `UPD` | [AWS IAM 权限评估全流程：从显式 Deny 到跨账号 AssumeRole](cloud/aws/iam/aws-iam-policy-evaluation.zh.md) | Cloud / aws | [📢](https://blog.csdn.net/PhilZhou/article/details/173153200) |
 
-### 2026-12-31 — 2 篇
+### 2026-12-31 — 3 篇
+
+**Add article: Karpathy's seven-layer learning path, from micrograd to autoresearch** (`070d6a3`)
+
+- `NEW` [Karpathy 的七层阶梯：从 94 行自动求导到彻夜跑实验的 Agent](data-ml/deep-learning/karpathy-learning-path.zh.md) — *Data & ML / deep-learning*
 
 **Add article: LightRAG, graph indexing and dual-level retrieval for RAG** (`1c6e47f`)
 
@@ -147,16 +151,15 @@
 
 - `NEW` [Best practices for Claude Code](ai/claude-code/best-practice-of-claude.md) — *AI / claude-code*
 
-### 2026-10-28 — 2 篇
+### 2026-10-28 — 1 篇
 
 **Add EN version of the sideloading attack article (parallel rewrite), cross-link bilingual pair** (`a02b589`)
 
 - `NEW` [Mobile App Sideloading Attacks: Trust Chains, Weak Points and Defences on Android and iOS](security/mobile-security/sideloading-attack-android-ios.en.md) — *Security / mobile-security* · [📢 CSDN](https://blog.csdn.net/PhilZhou/article/details/169528849)
-- `UPD` [移动 App 侧载攻击：Android 与 iOS 的信任链、突破口与防护](security/mobile-security/sideloading-attack-android-ios.zh.md) — *Security / mobile-security* · [📢 CSDN](https://blog.csdn.net/PhilZhou/article/details/169528154)
 
-*另有 143 条更早的改动未列出（见下方完整目录）。*
+*另有 144 条更早的改动未列出（见下方完整目录）。*
 
-## 全部文章 · 按加入时间 / All articles by date added（共 307 篇）
+## 全部文章 · 按加入时间 / All articles by date added（共 308 篇）
 
 回答「这篇是什么时候写的」。日期取自该文件**首次进入 git 历史**的提交
 （经 `--follow` 追踪重命名），因此仅被目录重组移动过的文件仍保留原始日期。
@@ -165,6 +168,7 @@
 ### 2026-12
 
 - `2026-12-31` · **devops** — [OpenTelemetry 原理：一条 Trace 如何从 SDK 穿过 Collector 到达后端](devops/observability/opentelemetry-mechanics.zh.md) · [📢 CSDN](https://blog.csdn.net/PhilZhou/article/details/173329790)
+- `2026-12-31` · **data-ml** — [Karpathy 的七层阶梯：从 94 行自动求导到彻夜跑实验的 Agent](data-ml/deep-learning/karpathy-learning-path.zh.md)
 - `2026-12-31` · **ai** — [LightRAG 原理：用知识图谱和双层检索补上向量 RAG 的短板](ai/concepts/lightrag-graph-rag.zh.md) · [📢 CSDN](https://blog.csdn.net/PhilZhou/article/details/173330010)
 - `2026-12-30` · **devops** — [EKS 两层入口：用一个 ALB 汇聚流量到 ingress-nginx](devops/kubernetes/ingress/alb-to-ingress-nginx-fan-in.zh.md) · [📢 CSDN](https://blog.csdn.net/PhilZhou/article/details/173280226)
 - `2026-12-30` · **cloud** — [AWS VPC DNS 解析：Route 53 Resolver 与多账号混合云 DNS 架构](cloud/aws/networking/route53-resolver.zh.md) · [📢 CSDN](https://blog.csdn.net/PhilZhou/article/details/173280329)
