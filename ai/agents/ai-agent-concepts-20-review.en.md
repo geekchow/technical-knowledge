@@ -142,6 +142,8 @@ As the run shows, exact-word matching misses plurals and synonyms. The slide say
 | 11 Routing | [Model routing](../model-routing/) |
 | 14 Harness | [DeepSeek Harness series](../deepseek-harness/) · [Claude Code best practices](../claude-code/claude-code-best-practices.en.md) |
 | 10, 12, 17 Planning, sub-agents, permissions | [Claude Code best practices](../claude-code/claude-code-best-practices.en.md) |
+| 1, 10–13 Loop and control flow | [From prompts to graphs: agent / loop / graph (in Chinese)](../claude-code/agent-loops-graphs.zh.md) |
+| §5 Observability (missing from the post) | [OpenTelemetry mechanics (in Chinese)](../../devops/observability/opentelemetry-mechanics.zh.md) |
 
 Gaps in this knowledge base the post exposes: **prompt injection / the lethal trifecta (16)**, **idempotent retries for agents (18)** and **evals (20)** have no dedicated article yet. Those three would be the most valuable additions.
 
