@@ -12,7 +12,7 @@ article that references them.
 |---|---|
 | [AI](./ai/) | LLM fundamentals, Transformer & attention internals, inference, agent harness, Claude Code, prompting, agents, model routing — 95 articles |
 | [Cloud](./cloud/) | AWS services — EKS, networking, DynamoDB, Lambda, IAM/KMS, CloudHSM — 17 articles |
-| [DevOps](./devops/) | CI/CD, Jenkins, Kubernetes, DNS, Linux, shell, observability — 61 articles |
+| [DevOps](./devops/) | CI/CD, Jenkins, Kubernetes, DNS, Linux, shell, observability — 62 articles |
 | [Languages](./languages/) | Java, Python, JavaScript and programming paradigms — 38 articles |
 | [Mobile](./mobile/) | iOS and Android build, packaging, CloudKit and App Store review — 18 articles |
 | [Web](./web/) | Front-end frameworks and markup — 3 articles |
@@ -316,6 +316,7 @@ _CI/CD, Jenkins, Kubernetes, DNS, Linux, shell, observability_
 **Observability**
 
 - [Instrumenting a Java Spring Boot Application on AWS EKS Fargate with Splunk Observability Cloud](devops/observability/splunk-o11y-eks-fargate-java-architecture.md)
+- [OpenTelemetry 原理：一条 Trace 如何从 SDK 穿过 Collector 到达后端](devops/observability/opentelemetry-mechanics.zh.md)
 
 **Practices**
 

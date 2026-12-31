@@ -93,6 +93,7 @@ CI/CD, Jenkins, Kubernetes, DNS, Linux, shell, observability.
 **Observability**
 
 - [Instrumenting a Java Spring Boot Application on AWS EKS Fargate with Splunk Observability Cloud](observability/splunk-o11y-eks-fargate-java-architecture.md)
+- [OpenTelemetry 原理：一条 Trace 如何从 SDK 穿过 Collector 到达后端](observability/opentelemetry-mechanics.zh.md)
 
 **Practices**
 

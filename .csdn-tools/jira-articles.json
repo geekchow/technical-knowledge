@@ -151,6 +151,13 @@
       "status": "Done",
       "articleId": "173280329",
       "csdnUrl": "https://blog.csdn.net/PhilZhou/article/details/173280329"
+    },
+    "KAN-50": {
+      "jiraId": "KAN-50",
+      "summary": "Telemetry",
+      "title": "OpenTelemetry 原理：一条 Trace 如何从 SDK 穿过 Collector 到达后端",
+      "articlePath": "devops/observability/opentelemetry-mechanics.zh.md",
+      "status": "In Progress"
     }
   }
 }
