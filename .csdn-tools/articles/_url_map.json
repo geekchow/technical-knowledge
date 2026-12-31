@@ -350,6 +350,13 @@
       "url": "https://blog.csdn.net/PhilZhou/article/details/173329790",
       "title": "OpenTelemetry 原理：一条 Trace 如何从 SDK 穿过 Collector 到达后端",
       "published": "2026-12-31"
+    },
+    "lightrag-graph-rag.zh.md": {
+      "src": "ai/concepts/lightrag-graph-rag.zh.md",
+      "articleId": "173330010",
+      "url": "https://blog.csdn.net/PhilZhou/article/details/173330010",
+      "title": "LightRAG 原理：用知识图谱和双层检索补上向量 RAG 的短板",
+      "published": "2026-12-31"
     }
   }
 }

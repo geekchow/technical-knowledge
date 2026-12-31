@@ -3,8 +3,8 @@
 [← 返回总索引](./README.md)
 
 > 本页由 `scripts/gen-latest.py` 生成，请勿手工编辑。
-> 生成时间：2026-12-31（HEAD `1c6e47f`）
-> 📢 = 已发布到 CSDN（共 71 篇），链接指向线上文章。
+> 生成时间：2026-12-31（HEAD `37b455f`）
+> 📢 = 已发布到 CSDN（共 72 篇），链接指向线上文章。
 
 ## 最近改动 / Recently added or updated
 
@@ -13,7 +13,7 @@
 
 | 日期 | | 文档 | 分类 | CSDN |
 |---|---|---|---|---|
-| 2026-12-31 | `NEW` | [LightRAG 原理：用知识图谱和双层检索补上向量 RAG 的短板](ai/concepts/lightrag-graph-rag.zh.md) | AI / concepts |  |
+| 2026-12-31 | `NEW` | [LightRAG 原理：用知识图谱和双层检索补上向量 RAG 的短板](ai/concepts/lightrag-graph-rag.zh.md) | AI / concepts | [📢](https://blog.csdn.net/PhilZhou/article/details/173330010) |
 | 2026-12-31 | `NEW` | [OpenTelemetry 原理：一条 Trace 如何从 SDK 穿过 Collector 到达后端](devops/observability/opentelemetry-mechanics.zh.md) | DevOps / observability | [📢](https://blog.csdn.net/PhilZhou/article/details/173329790) |
 | 2026-12-30 | `NEW` | [从 Prompt 到 Graph：Agent、Loop、Graph 的演进与设计原则](ai/claude-code/agent-loops-graphs.zh.md) | AI / claude-code |  |
 | 2026-12-30 | `NEW` | [AWS VPC DNS 解析：Route 53 Resolver 与多账号混合云 DNS 架构](cloud/aws/networking/route53-resolver.zh.md) | Cloud / aws | [📢](https://blog.csdn.net/PhilZhou/article/details/173280329) |
@@ -28,7 +28,7 @@
 
 **Add article: LightRAG, graph indexing and dual-level retrieval for RAG** (`1c6e47f`)
 
-- `NEW` [LightRAG 原理：用知识图谱和双层检索补上向量 RAG 的短板](ai/concepts/lightrag-graph-rag.zh.md) — *AI / concepts*
+- `NEW` [LightRAG 原理：用知识图谱和双层检索补上向量 RAG 的短板](ai/concepts/lightrag-graph-rag.zh.md) — *AI / concepts* · [📢 CSDN](https://blog.csdn.net/PhilZhou/article/details/173330010)
 
 **Add article: OpenTelemetry mechanics, from SDK and context propagation to the Collector pipeline** (`6d26140`)
 
@@ -165,7 +165,7 @@
 ### 2026-12
 
 - `2026-12-31` · **devops** — [OpenTelemetry 原理：一条 Trace 如何从 SDK 穿过 Collector 到达后端](devops/observability/opentelemetry-mechanics.zh.md) · [📢 CSDN](https://blog.csdn.net/PhilZhou/article/details/173329790)
-- `2026-12-31` · **ai** — [LightRAG 原理：用知识图谱和双层检索补上向量 RAG 的短板](ai/concepts/lightrag-graph-rag.zh.md)
+- `2026-12-31` · **ai** — [LightRAG 原理：用知识图谱和双层检索补上向量 RAG 的短板](ai/concepts/lightrag-graph-rag.zh.md) · [📢 CSDN](https://blog.csdn.net/PhilZhou/article/details/173330010)
 - `2026-12-30` · **devops** — [EKS 两层入口：用一个 ALB 汇聚流量到 ingress-nginx](devops/kubernetes/ingress/alb-to-ingress-nginx-fan-in.zh.md) · [📢 CSDN](https://blog.csdn.net/PhilZhou/article/details/173280226)
 - `2026-12-30` · **cloud** — [AWS VPC DNS 解析：Route 53 Resolver 与多账号混合云 DNS 架构](cloud/aws/networking/route53-resolver.zh.md) · [📢 CSDN](https://blog.csdn.net/PhilZhou/article/details/173280329)
 - `2026-12-30` · **ai** — [从 Prompt 到 Graph：Agent、Loop、Graph 的演进与设计原则](ai/claude-code/agent-loops-graphs.zh.md)

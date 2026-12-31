@@ -166,7 +166,9 @@
       "summary": "LightRAG",
       "title": "LightRAG 原理：用知识图谱和双层检索补上向量 RAG 的短板",
       "articlePath": "ai/concepts/lightrag-graph-rag.zh.md",
-      "status": "In Progress"
+      "status": "Done",
+      "articleId": "173330010",
+      "csdnUrl": "https://blog.csdn.net/PhilZhou/article/details/173330010"
     }
   }
 }
