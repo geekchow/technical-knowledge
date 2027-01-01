@@ -25,6 +25,7 @@ AWS services — EKS, networking, DynamoDB, Lambda, IAM/KMS.
 
 - [新 Pod 尚未就绪就被挂到 ALB 上导致 502](aws/eks/alb-502-new-pods-not-ready.zh.md) · [502s When New Pods Join an ALB Before They Can Serve](aws/eks/alb-502-new-pods-not-ready.en.md)
 - [AWS EKS Add-ons Explained](aws/eks/aws-eks-addon.md)
+- [AWS Load Balancer Controller 工作原理：一个 Ingress 如何变成一台 ALB](aws/eks/aws-load-balancer-controller.zh.md)
 - [What is AWS EKS?](aws/eks/AWS-EKS.md)
 - [ECS vs EKS](aws/eks/ECS-vs-EKS.md)
 - [EKS 访问控制：IAM 与 Kubernetes RBAC 的双层授权](aws/eks/eks-iam-and-kubernetes-rbac.zh.md)

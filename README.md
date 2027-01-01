@@ -11,7 +11,7 @@ article that references them.
 | Category | Contents |
 |---|---|
 | [AI](./ai/) | LLM fundamentals, Transformer & attention internals, inference, agent harness, Claude Code, prompting, agents, model routing — 98 articles |
-| [Cloud](./cloud/) | AWS services — EKS, networking, DynamoDB, Lambda, IAM/KMS, CloudHSM — 17 articles |
+| [Cloud](./cloud/) | AWS services — EKS, networking, DynamoDB, Lambda, IAM/KMS, CloudHSM — 18 articles |
 | [DevOps](./devops/) | CI/CD, Jenkins, Kubernetes, DNS, Linux, shell, observability — 62 articles |
 | [Languages](./languages/) | Java, Python, JavaScript and programming paradigms — 38 articles |
 | [Mobile](./mobile/) | iOS and Android build, packaging, CloudKit and App Store review — 18 articles |
@@ -192,6 +192,7 @@ _AWS services — EKS, networking, DynamoDB, Lambda, IAM/KMS_
 
 - [新 Pod 尚未就绪就被挂到 ALB 上导致 502](cloud/aws/eks/alb-502-new-pods-not-ready.zh.md) · [502s When New Pods Join an ALB Before They Can Serve](cloud/aws/eks/alb-502-new-pods-not-ready.en.md)
 - [AWS EKS Add-ons Explained](cloud/aws/eks/aws-eks-addon.md)
+- [AWS Load Balancer Controller 工作原理：一个 Ingress 如何变成一台 ALB](cloud/aws/eks/aws-load-balancer-controller.zh.md)
 - [What is AWS EKS?](cloud/aws/eks/AWS-EKS.md)
 - [ECS vs EKS](cloud/aws/eks/ECS-vs-EKS.md)
 - [EKS 访问控制：IAM 与 Kubernetes RBAC 的双层授权](cloud/aws/eks/eks-iam-and-kubernetes-rbac.zh.md)

@@ -169,6 +169,14 @@
       "status": "Done",
       "articleId": "173330010",
       "csdnUrl": "https://blog.csdn.net/PhilZhou/article/details/173330010"
+    },
+    "KAN-113": {
+      "jiraId": "KAN-113",
+      "summary": "EKS aws loadbalancer controller",
+      "title": "AWS Load Balancer Controller 工作原理：一个 Ingress 如何变成一台 ALB",
+      "articlePath": "cloud/aws/eks/aws-load-balancer-controller.zh.md",
+      "status": "In Progress",
+      "_note": "KAN-57 (To Do, 'AWS load balancer controller') covers the same subject; not closed automatically."
     }
   }
 }
