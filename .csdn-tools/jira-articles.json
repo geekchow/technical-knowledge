@@ -175,7 +175,9 @@
       "summary": "EKS aws loadbalancer controller",
       "title": "AWS Load Balancer Controller 工作原理：一个 Ingress 如何变成一台 ALB",
       "articlePath": "cloud/aws/eks/aws-load-balancer-controller.zh.md",
-      "status": "In Progress",
+      "status": "Done",
+      "articleId": "173367057",
+      "csdnUrl": "https://blog.csdn.net/PhilZhou/article/details/173367057",
       "_note": "KAN-57 (To Do, 'AWS load balancer controller') covers the same subject; not closed automatically."
     },
     "KAN-144": {
@@ -183,7 +185,9 @@
       "summary": "PlantUML & Dot With VSCode",
       "title": "在 VS Code 里用 PlantUML 和 Graphviz 画图：从一段文本到一张图的渲染链路",
       "articlePath": "tools/vscode/plantuml-graphviz-in-vscode.zh.md",
-      "status": "In Progress"
+      "status": "Done",
+      "articleId": "173367170",
+      "csdnUrl": "https://blog.csdn.net/PhilZhou/article/details/173367170"
     }
   }
 }

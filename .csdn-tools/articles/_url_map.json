@@ -357,6 +357,20 @@
       "url": "https://blog.csdn.net/PhilZhou/article/details/173330010",
       "title": "LightRAG 原理：用知识图谱和双层检索补上向量 RAG 的短板",
       "published": "2026-12-31"
+    },
+    "aws-load-balancer-controller.zh.md": {
+      "src": "cloud/aws/eks/aws-load-balancer-controller.zh.md",
+      "articleId": "173367057",
+      "url": "https://blog.csdn.net/PhilZhou/article/details/173367057",
+      "title": "AWS Load Balancer Controller 工作原理：一个 Ingress 如何变成一台 ALB",
+      "published": "2027-01-01"
+    },
+    "plantuml-graphviz-in-vscode.zh.md": {
+      "src": "tools/vscode/plantuml-graphviz-in-vscode.zh.md",
+      "articleId": "173367170",
+      "url": "https://blog.csdn.net/PhilZhou/article/details/173367170",
+      "title": "在 VS Code 里用 PlantUML 和 Graphviz 画图：从一段文本到一张图的渲染链路",
+      "published": "2027-01-01"
     }
   }
 }

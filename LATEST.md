@@ -3,8 +3,8 @@
 [← 返回总索引](./README.md)
 
 > 本页由 `scripts/gen-latest.py` 生成，请勿手工编辑。
-> 生成时间：2027-01-01（HEAD `39f2859`）
-> 📢 = 已发布到 CSDN（共 72 篇），链接指向线上文章。
+> 生成时间：2027-01-01（HEAD `ed2b46d`）
+> 📢 = 已发布到 CSDN（共 74 篇），链接指向线上文章。
 
 ## 最近改动 / Recently added or updated
 
@@ -13,8 +13,8 @@
 
 | 日期 | | 文档 | 分类 | CSDN |
 |---|---|---|---|---|
-| 2027-01-01 | `NEW` | [在 VS Code 里用 PlantUML 和 Graphviz 画图：从一段文本到一张图的渲染链路](tools/vscode/plantuml-graphviz-in-vscode.zh.md) | Tools / vscode |  |
-| 2027-01-01 | `NEW` | [AWS Load Balancer Controller 工作原理：一个 Ingress 如何变成一台 ALB](cloud/aws/eks/aws-load-balancer-controller.zh.md) | Cloud / aws |  |
+| 2027-01-01 | `NEW` | [在 VS Code 里用 PlantUML 和 Graphviz 画图：从一段文本到一张图的渲染链路](tools/vscode/plantuml-graphviz-in-vscode.zh.md) | Tools / vscode | [📢](https://blog.csdn.net/PhilZhou/article/details/173367170) |
+| 2027-01-01 | `NEW` | [AWS Load Balancer Controller 工作原理：一个 Ingress 如何变成一台 ALB](cloud/aws/eks/aws-load-balancer-controller.zh.md) | Cloud / aws | [📢](https://blog.csdn.net/PhilZhou/article/details/173367057) |
 | 2026-12-31 | `NEW` | ["Harness, Loops and Graphs": What the Viral Agent-Architecture Post Says, and What's Worth Keeping](ai/agents/harness-loops-graphs-review.en.md) | AI / agents |  |
 | 2026-12-31 | `UPD` | ["20 AI Agent Concepts to Learn in 2027": A Fact-Checked Review](ai/agents/ai-agent-concepts-20-review.en.md) | AI / agents |  |
 | 2026-12-31 | `NEW` | [Karpathy 的七层阶梯：从 94 行自动求导到彻夜跑实验的 Agent](data-ml/deep-learning/karpathy-learning-path.zh.md) | Data & ML / deep-learning |  |
@@ -28,11 +28,11 @@
 
 **Add article: PlantUML and Graphviz in VS Code, traced through the render chain** (`39f2859`)
 
-- `NEW` [在 VS Code 里用 PlantUML 和 Graphviz 画图：从一段文本到一张图的渲染链路](tools/vscode/plantuml-graphviz-in-vscode.zh.md) — *Tools / vscode*
+- `NEW` [在 VS Code 里用 PlantUML 和 Graphviz 画图：从一段文本到一张图的渲染链路](tools/vscode/plantuml-graphviz-in-vscode.zh.md) — *Tools / vscode* · [📢 CSDN](https://blog.csdn.net/PhilZhou/article/details/173367170)
 
 **Add article: how the AWS Load Balancer Controller turns an Ingress into an ALB** (`b1831fb`)
 
-- `NEW` [AWS Load Balancer Controller 工作原理：一个 Ingress 如何变成一台 ALB](cloud/aws/eks/aws-load-balancer-controller.zh.md) — *Cloud / aws*
+- `NEW` [AWS Load Balancer Controller 工作原理：一个 Ingress 如何变成一台 ALB](cloud/aws/eks/aws-load-balancer-controller.zh.md) — *Cloud / aws* · [📢 CSDN](https://blog.csdn.net/PhilZhou/article/details/173367057)
 
 ### 2026-12-31 — 5 篇
 
@@ -168,8 +168,8 @@
 
 ### 2027-01
 
-- `2027-01-01` · **tools** — [在 VS Code 里用 PlantUML 和 Graphviz 画图：从一段文本到一张图的渲染链路](tools/vscode/plantuml-graphviz-in-vscode.zh.md)
-- `2027-01-01` · **cloud** — [AWS Load Balancer Controller 工作原理：一个 Ingress 如何变成一台 ALB](cloud/aws/eks/aws-load-balancer-controller.zh.md)
+- `2027-01-01` · **tools** — [在 VS Code 里用 PlantUML 和 Graphviz 画图：从一段文本到一张图的渲染链路](tools/vscode/plantuml-graphviz-in-vscode.zh.md) · [📢 CSDN](https://blog.csdn.net/PhilZhou/article/details/173367170)
+- `2027-01-01` · **cloud** — [AWS Load Balancer Controller 工作原理：一个 Ingress 如何变成一台 ALB](cloud/aws/eks/aws-load-balancer-controller.zh.md) · [📢 CSDN](https://blog.csdn.net/PhilZhou/article/details/173367057)
 
 ### 2026-12
 
