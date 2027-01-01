@@ -10,9 +10,9 @@ article that references them.
 
 | Category | Contents |
 |---|---|
-| [AI](./ai/) | LLM fundamentals, Transformer & attention internals, inference, agent harness, Claude Code, prompting, agents, model routing — 98 articles |
+| [AI](./ai/) | LLM fundamentals, Transformer & attention internals, inference, agent harness, Claude Code, prompting, agents, model routing — 104 articles |
 | [Cloud](./cloud/) | AWS services — EKS, networking, DynamoDB, Lambda, IAM/KMS, CloudHSM — 18 articles |
-| [DevOps](./devops/) | CI/CD, Jenkins, Kubernetes, DNS, Linux, shell, observability — 62 articles |
+| [DevOps](./devops/) | CI/CD, Jenkins, Kubernetes, DNS, Linux, shell, observability — 64 articles |
 | [Languages](./languages/) | Java, Python, JavaScript and programming paradigms — 38 articles |
 | [Mobile](./mobile/) | iOS and Android build, packaging, CloudKit and App Store review — 18 articles |
 | [Web](./web/) | Front-end frameworks and markup — 3 articles |
@@ -41,6 +41,8 @@ _LLM fundamentals & inference, Claude Code, prompting, agents, model routing_
 - [AI Agent 记忆的 6 个层级：从 CLAUDE.md 到「统一大脑」](ai/agents/ai-agent-memory-6-levels.md)
 - [memsearch 深入拆解：一段对话是怎么变成跨工具共享记忆的](ai/agents/memsearch-shared-agent-memory.zh.md)
 - [memsearch in Depth: How a Conversation Becomes Memory Shared Across Agent Tools](ai/agents/memsearch-shared-agent-memory.en.md)
+- [信任金字塔与「软件工厂」：Lauren Tan 谈如何让智能体写出能直接合并的代码](ai/agents/trust-pyramid-and-software-factory.zh.md) · [The Trust Pyramid and the "Software Factory": Lauren Tan on Getting Agent Code You Can Merge](ai/agents/trust-pyramid-and-software-factory.en.md)
+- [Agent Harness 与长期记忆：七层结构、文件还是数据库，以及 Mem0 的检索打分](ai/agents/agent-harness-and-long-term-memory.zh.md) · [Agent Harness and Long-Term Memory: Seven Layers, Files vs Databases, and How Mem0 Scores Retrieval](ai/agents/agent-harness-and-long-term-memory.en.md)
 - ["20 AI Agent Concepts to Learn in 2027": A Fact-Checked Review](ai/agents/ai-agent-concepts-20-review.en.md)
 - ["Harness, Loops and Graphs": What the Viral Agent-Architecture Post Says, and What's Worth Keeping](ai/agents/harness-loops-graphs-review.en.md)
 - [从 claude-mem 迁移到 memsearch：Claude Code 记忆插件实操记录](ai/agents/claude-mem-to-memsearch-migration.zh.md)
@@ -58,6 +60,7 @@ _LLM fundamentals & inference, Claude Code, prompting, agents, model routing_
 - [skill](ai/claude-code/skill.md)
 - [How Playwright Works with Claude Code](ai/claude-code/playwright-with-claude-code.md)
 - [chrome-devtools-mcp 与 Playwright：调试者的眼睛 vs. 测试者的手](ai/claude-code/chrome-devtools-mcp-vs-playwright.zh.md) · [chrome-devtools-mcp vs. Playwright: Debugger's Eyes vs. Tester's Hands](ai/claude-code/chrome-devtools-mcp-vs-playwright.en.md)
+- [Claude Code 团队谈编程的未来：从「写代码」到「定义系统的性质」](ai/claude-code/claude-code-team-on-future-of-programming.zh.md) · [The Claude Code Team on the Future of Programming: From Writing Code to Specifying Properties](ai/claude-code/claude-code-team-on-future-of-programming.en.md)
 - [Claude Skills Marketplace](ai/claude-code/skills-marketplace.md)
 - [从 Prompt 到 Graph：Agent、Loop、Graph 的演进与设计原则](ai/claude-code/agent-loops-graphs.zh.md)
 
@@ -311,6 +314,7 @@ _CI/CD, Jenkins, Kubernetes, DNS, Linux, shell, observability_
 **Networking**
 
 - [Nginx 做反向代理：角色、实现，以及那些会咬人的默认值](devops/networking/nginx-as-a-reverse-proxy.zh.md) · [Nginx as a Reverse Proxy](devops/networking/nginx-as-a-reverse-proxy.en.md)
+- [从一台物理机到 Kubernetes：DevOps 必懂的网络概念演进](devops/networking/networking-evolution-servers-to-kubernetes.zh.md) · [From One Server to Kubernetes: The Networking Concepts Every DevOps Engineer Needs](devops/networking/networking-evolution-servers-to-kubernetes.en.md)
 - [forward reverse proxy](devops/networking/forward_reverse_proxy.md)
 
 **Nexus**

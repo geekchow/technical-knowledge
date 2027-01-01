@@ -10,6 +10,8 @@ LLM fundamentals and inference, agent harness, Claude Code, prompting, agents, m
 - [AI Agent 记忆的 6 个层级：从 CLAUDE.md 到「统一大脑」](agents/ai-agent-memory-6-levels.md)
 - [memsearch 深入拆解：一段对话是怎么变成跨工具共享记忆的](agents/memsearch-shared-agent-memory.zh.md)
 - [memsearch in Depth: How a Conversation Becomes Memory Shared Across Agent Tools](agents/memsearch-shared-agent-memory.en.md)
+- [信任金字塔与「软件工厂」：Lauren Tan 谈如何让智能体写出能直接合并的代码](agents/trust-pyramid-and-software-factory.zh.md) · [The Trust Pyramid and the "Software Factory": Lauren Tan on Getting Agent Code You Can Merge](agents/trust-pyramid-and-software-factory.en.md)
+- [Agent Harness 与长期记忆：七层结构、文件还是数据库，以及 Mem0 的检索打分](agents/agent-harness-and-long-term-memory.zh.md) · [Agent Harness and Long-Term Memory: Seven Layers, Files vs Databases, and How Mem0 Scores Retrieval](agents/agent-harness-and-long-term-memory.en.md)
 - ["20 AI Agent Concepts to Learn in 2027": A Fact-Checked Review](agents/ai-agent-concepts-20-review.en.md)
 - ["Harness, Loops and Graphs": What the Viral Agent-Architecture Post Says, and What's Worth Keeping](agents/harness-loops-graphs-review.en.md)
 - [从 claude-mem 迁移到 memsearch：Claude Code 记忆插件实操记录](agents/claude-mem-to-memsearch-migration.zh.md)
@@ -27,6 +29,7 @@ LLM fundamentals and inference, agent harness, Claude Code, prompting, agents, m
 - [skill](claude-code/skill.md)
 - [How Playwright Works with Claude Code](claude-code/playwright-with-claude-code.md)
 - [chrome-devtools-mcp 与 Playwright：调试者的眼睛 vs. 测试者的手](claude-code/chrome-devtools-mcp-vs-playwright.zh.md) · [chrome-devtools-mcp vs. Playwright: Debugger's Eyes vs. Tester's Hands](claude-code/chrome-devtools-mcp-vs-playwright.en.md)
+- [Claude Code 团队谈编程的未来：从「写代码」到「定义系统的性质」](claude-code/claude-code-team-on-future-of-programming.zh.md) · [The Claude Code Team on the Future of Programming: From Writing Code to Specifying Properties](claude-code/claude-code-team-on-future-of-programming.en.md)
 - [Claude Skills Marketplace](claude-code/skills-marketplace.md)
 - [从 Prompt 到 Graph：Agent、Loop、Graph 的演进与设计原则](claude-code/agent-loops-graphs.zh.md)
 
