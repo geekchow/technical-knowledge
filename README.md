@@ -18,7 +18,7 @@ article that references them.
 | [Web](./web/) | Front-end frameworks and markup — 3 articles |
 | [Data & ML](./data-ml/) | Data preparation, notebooks, deep learning, local LLMs — 20 articles |
 | [Security](./security/) | TLS/HTTPS, authentication, mobile app hardening — 10 articles |
-| [Tools](./tools/) | Docker, Git, VS Code and self-hosted services — 10 articles |
+| [Tools](./tools/) | Docker, Git, VS Code and self-hosted services — 11 articles |
 
 Outside the categories, [`docs/`](./docs/) holds the backlog plus any plans and specs, and
 [`raw/`](./raw/README.md) holds the unpolished study notes that the published article series are
@@ -569,6 +569,7 @@ _Docker, Git, VS Code and self-hosted services_
 
 **VS Code**
 
+- [在 VS Code 里用 PlantUML 和 Graphviz 画图：从一段文本到一张图的渲染链路](tools/vscode/plantuml-graphviz-in-vscode.zh.md)
 - [VS-Code](tools/vscode/VS-Code.md)
 
 **General**

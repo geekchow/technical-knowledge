@@ -21,6 +21,7 @@ Docker, Git, VS Code and self-hosted services.
 
 **VS Code**
 
+- [在 VS Code 里用 PlantUML 和 Graphviz 画图：从一段文本到一张图的渲染链路](vscode/plantuml-graphviz-in-vscode.zh.md)
 - [VS-Code](vscode/VS-Code.md)
 
 **General**

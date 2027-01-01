@@ -3,7 +3,7 @@
 [← 返回总索引](./README.md)
 
 > 本页由 `scripts/gen-latest.py` 生成，请勿手工编辑。
-> 生成时间：2026-12-31（HEAD `fe63545`）
+> 生成时间：2027-01-01（HEAD `b1831fb`）
 > 📢 = 已发布到 CSDN（共 72 篇），链接指向线上文章。
 
 ## 最近改动 / Recently added or updated
@@ -13,6 +13,7 @@
 
 | 日期 | | 文档 | 分类 | CSDN |
 |---|---|---|---|---|
+| 2027-01-01 | `NEW` | [AWS Load Balancer Controller 工作原理：一个 Ingress 如何变成一台 ALB](cloud/aws/eks/aws-load-balancer-controller.zh.md) | Cloud / aws |  |
 | 2026-12-31 | `NEW` | ["Harness, Loops and Graphs": What the Viral Agent-Architecture Post Says, and What's Worth Keeping](ai/agents/harness-loops-graphs-review.en.md) | AI / agents |  |
 | 2026-12-31 | `UPD` | ["20 AI Agent Concepts to Learn in 2027": A Fact-Checked Review](ai/agents/ai-agent-concepts-20-review.en.md) | AI / agents |  |
 | 2026-12-31 | `NEW` | [Karpathy 的七层阶梯：从 94 行自动求导到彻夜跑实验的 Agent](data-ml/deep-learning/karpathy-learning-path.zh.md) | Data & ML / deep-learning |  |
@@ -22,7 +23,12 @@
 | 2026-12-30 | `NEW` | [AWS VPC DNS 解析：Route 53 Resolver 与多账号混合云 DNS 架构](cloud/aws/networking/route53-resolver.zh.md) | Cloud / aws | [📢](https://blog.csdn.net/PhilZhou/article/details/173280329) |
 | 2026-12-30 | `NEW` | [EKS 两层入口：用一个 ALB 汇聚流量到 ingress-nginx](devops/kubernetes/ingress/alb-to-ingress-nginx-fan-in.zh.md) | DevOps / kubernetes | [📢](https://blog.csdn.net/PhilZhou/article/details/173280226) |
 | 2026-12-29 | `NEW` | [AWS VPC 出站流量设计：NAT Gateway、Egress-Only IGW 与集中式出口 VPC](cloud/aws/networking/vpc-egress-design.zh.md) | Cloud / aws | [📢](https://blog.csdn.net/PhilZhou/article/details/173230818) |
-| 2026-12-29 | `NEW` | [EKS 访问控制：IAM 与 Kubernetes RBAC 的双层授权](cloud/aws/eks/eks-iam-and-kubernetes-rbac.zh.md) | Cloud / aws | [📢](https://blog.csdn.net/PhilZhou/article/details/173230696) |
+
+### 2027-01-01 — 1 篇
+
+**Add article: how the AWS Load Balancer Controller turns an Ingress into an ALB** (`b1831fb`)
+
+- `NEW` [AWS Load Balancer Controller 工作原理：一个 Ingress 如何变成一台 ALB](cloud/aws/eks/aws-load-balancer-controller.zh.md) — *Cloud / aws*
 
 ### 2026-12-31 — 5 篇
 
@@ -141,7 +147,7 @@
 
 - `NEW` [Best Practices for Claude Code: Guide the Model, Enforce in the Harness](ai/claude-code/claude-code-best-practices.en.md) — *AI / claude-code* · [📢 CSDN](https://blog.csdn.net/PhilZhou/article/details/171291736)
 
-### 2026-11-22 — 4 篇
+### 2026-11-22 — 3 篇
 
 **Add Chinese version of the ALB 502 new-pods article; cross-link the bilingual pair** (`117dbd2`)
 
@@ -151,15 +157,18 @@
 **Add Chinese version of the CloudHSM throttling article; rename EN to .en.md and cross-link the pair** (`b00ce05`)
 
 - `UPD` [Doubling EKS Pods Broke CloudHSM: "The HSM could not queue the request for processing"](cloud/aws/cloudhsm/cloudhsm-throttling-on-eks.en.md) — *Cloud / aws* · [📢 CSDN](https://blog.csdn.net/PhilZhou/article/details/171224044)
-- `NEW` [EKS Pod 翻倍后 CloudHSM 报错："The HSM could not queue the request for processing"](cloud/aws/cloudhsm/cloudhsm-throttling-on-eks.zh.md) — *Cloud / aws* · [📢 CSDN](https://blog.csdn.net/PhilZhou/article/details/171223960)
 
-*另有 146 条更早的改动未列出（见下方完整目录）。*
+*另有 147 条更早的改动未列出（见下方完整目录）。*
 
-## 全部文章 · 按加入时间 / All articles by date added（共 310 篇）
+## 全部文章 · 按加入时间 / All articles by date added（共 311 篇）
 
 回答「这篇是什么时候写的」。日期取自该文件**首次进入 git 历史**的提交
 （经 `--follow` 追踪重命名），因此仅被目录重组移动过的文件仍保留原始日期。
 
+
+### 2027-01
+
+- `2027-01-01` · **cloud** — [AWS Load Balancer Controller 工作原理：一个 Ingress 如何变成一台 ALB](cloud/aws/eks/aws-load-balancer-controller.zh.md)
 
 ### 2026-12
 
