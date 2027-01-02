@@ -89,6 +89,7 @@ CI/CD, Jenkins, Kubernetes, DNS, Linux, shell, observability.
 **Networking**
 
 - [Nginx 做反向代理：角色、实现，以及那些会咬人的默认值](networking/nginx-as-a-reverse-proxy.zh.md) · [Nginx as a Reverse Proxy](networking/nginx-as-a-reverse-proxy.en.md)
+- [从一台物理机到 Kubernetes：DevOps 必懂的网络概念演进](networking/networking-evolution-servers-to-kubernetes.zh.md) · [From One Server to Kubernetes: The Networking Concepts Every DevOps Engineer Needs](networking/networking-evolution-servers-to-kubernetes.en.md)
 - [forward reverse proxy](networking/forward_reverse_proxy.md)
 
 **Nexus**

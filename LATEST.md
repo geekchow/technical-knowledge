@@ -3,7 +3,7 @@
 [← 返回总索引](./README.md)
 
 > 本页由 `scripts/gen-latest.py` 生成，请勿手工编辑。
-> 生成时间：2027-01-02（HEAD `7e928a2`）
+> 生成时间：2027-01-02（HEAD `c042b02`）
 > 📢 = 已发布到 CSDN（共 76 篇），链接指向线上文章。
 
 ## 最近改动 / Recently added or updated
@@ -13,18 +13,29 @@
 
 | 日期 | | 文档 | 分类 | CSDN |
 |---|---|---|---|---|
+| 2027-01-02 | `NEW` | [Agent Harness and Long-Term Memory: Seven Layers, Files vs Databases, and How Mem0 Scores Retrieval](ai/agents/agent-harness-and-long-term-memory.en.md) | AI / agents |  |
+| 2027-01-02 | `NEW` | [Agent Harness 与长期记忆：七层结构、文件还是数据库，以及 Mem0 的检索打分](ai/agents/agent-harness-and-long-term-memory.zh.md) | AI / agents |  |
+| 2027-01-02 | `NEW` | [The Trust Pyramid and the "Software Factory": Lauren Tan on Getting Agent Code You Can Merge](ai/agents/trust-pyramid-and-software-factory.en.md) | AI / agents |  |
+| 2027-01-02 | `NEW` | [信任金字塔与「软件工厂」：Lauren Tan 谈如何让智能体写出能直接合并的代码](ai/agents/trust-pyramid-and-software-factory.zh.md) | AI / agents |  |
+| 2027-01-02 | `NEW` | [The Claude Code Team on the Future of Programming: From Writing Code to Specifying Properties](ai/claude-code/claude-code-team-on-future-of-programming.en.md) | AI / claude-code |  |
+| 2027-01-02 | `NEW` | [Claude Code 团队谈编程的未来：从「写代码」到「定义系统的性质」](ai/claude-code/claude-code-team-on-future-of-programming.zh.md) | AI / claude-code |  |
+| 2027-01-02 | `NEW` | [From One Server to Kubernetes: The Networking Concepts Every DevOps Engineer Needs](devops/networking/networking-evolution-servers-to-kubernetes.en.md) | DevOps / networking |  |
+| 2027-01-02 | `NEW` | [从一台物理机到 Kubernetes：DevOps 必懂的网络概念演进](devops/networking/networking-evolution-servers-to-kubernetes.zh.md) | DevOps / networking |  |
 | 2027-01-02 | `NEW` | [Flux 管理 Helm 的三个资源：HelmRepository、HelmChart 与 HelmRelease 如何协作](devops/kubernetes/gitops/flux-helm-resources.zh.md) | DevOps / kubernetes | [📢](https://blog.csdn.net/PhilZhou/article/details/173400487) |
 | 2027-01-02 | `NEW` | [Kubernetes 金丝雀发布：从副本比例到按权重路由的流量切分机制](devops/kubernetes/release-strategies/canary-deployment.zh.md) | DevOps / kubernetes | [📢](https://blog.csdn.net/PhilZhou/article/details/173400409) |
-| 2027-01-01 | `NEW` | [在 VS Code 里用 PlantUML 和 Graphviz 画图：从一段文本到一张图的渲染链路](tools/vscode/plantuml-graphviz-in-vscode.zh.md) | Tools / vscode | [📢](https://blog.csdn.net/PhilZhou/article/details/173367170) |
-| 2027-01-01 | `NEW` | [AWS Load Balancer Controller 工作原理：一个 Ingress 如何变成一台 ALB](cloud/aws/eks/aws-load-balancer-controller.zh.md) | Cloud / aws | [📢](https://blog.csdn.net/PhilZhou/article/details/173367057) |
-| 2026-12-31 | `NEW` | ["Harness, Loops and Graphs": What the Viral Agent-Architecture Post Says, and What's Worth Keeping](ai/agents/harness-loops-graphs-review.en.md) | AI / agents |  |
-| 2026-12-31 | `UPD` | ["20 AI Agent Concepts to Learn in 2027": A Fact-Checked Review](ai/agents/ai-agent-concepts-20-review.en.md) | AI / agents |  |
-| 2026-12-31 | `NEW` | [Karpathy 的七层阶梯：从 94 行自动求导到彻夜跑实验的 Agent](data-ml/deep-learning/karpathy-learning-path.zh.md) | Data & ML / deep-learning |  |
-| 2026-12-31 | `NEW` | [LightRAG 原理：用知识图谱和双层检索补上向量 RAG 的短板](ai/concepts/lightrag-graph-rag.zh.md) | AI / concepts | [📢](https://blog.csdn.net/PhilZhou/article/details/173330010) |
-| 2026-12-31 | `NEW` | [OpenTelemetry 原理：一条 Trace 如何从 SDK 穿过 Collector 到达后端](devops/observability/opentelemetry-mechanics.zh.md) | DevOps / observability | [📢](https://blog.csdn.net/PhilZhou/article/details/173329790) |
-| 2026-12-30 | `NEW` | [从 Prompt 到 Graph：Agent、Loop、Graph 的演进与设计原则](ai/claude-code/agent-loops-graphs.zh.md) | AI / claude-code |  |
 
-### 2027-01-02 — 2 篇
+### 2027-01-02 — 10 篇
+
+**Add four video-subtitle articles (zh/en pairs) (#2)** (`c042b02`)
+
+- `NEW` [Agent Harness and Long-Term Memory: Seven Layers, Files vs Databases, and How Mem0 Scores Retrieval](ai/agents/agent-harness-and-long-term-memory.en.md) — *AI / agents*
+- `NEW` [Agent Harness 与长期记忆：七层结构、文件还是数据库，以及 Mem0 的检索打分](ai/agents/agent-harness-and-long-term-memory.zh.md) — *AI / agents*
+- `NEW` [The Trust Pyramid and the "Software Factory": Lauren Tan on Getting Agent Code You Can Merge](ai/agents/trust-pyramid-and-software-factory.en.md) — *AI / agents*
+- `NEW` [信任金字塔与「软件工厂」：Lauren Tan 谈如何让智能体写出能直接合并的代码](ai/agents/trust-pyramid-and-software-factory.zh.md) — *AI / agents*
+- `NEW` [The Claude Code Team on the Future of Programming: From Writing Code to Specifying Properties](ai/claude-code/claude-code-team-on-future-of-programming.en.md) — *AI / claude-code*
+- `NEW` [Claude Code 团队谈编程的未来：从「写代码」到「定义系统的性质」](ai/claude-code/claude-code-team-on-future-of-programming.zh.md) — *AI / claude-code*
+- `NEW` [From One Server to Kubernetes: The Networking Concepts Every DevOps Engineer Needs](devops/networking/networking-evolution-servers-to-kubernetes.en.md) — *DevOps / networking*
+- `NEW` [从一台物理机到 Kubernetes：DevOps 必懂的网络概念演进](devops/networking/networking-evolution-servers-to-kubernetes.zh.md) — *DevOps / networking*
 
 **Add article: how Flux's HelmRepository, HelmChart and HelmRelease cooperate** (`fc60419`)
 
@@ -113,7 +124,7 @@
 - `NEW` [用 Bun 做进程编排：Bun.spawn、spawnSync 与子进程管理](languages/javascript/bun-process-management.zh.md) — *Languages / javascript* · [📢 CSDN](https://blog.csdn.net/PhilZhou/article/details/173103146)
 - `UPD` [Bun：把 JavaScript 工具链压缩成一个二进制](languages/javascript/bun-runtime-and-toolkit.zh.md) — *Languages / javascript*
 
-### 2026-12-13 — 4 篇
+### 2026-12-13 — 3 篇
 
 **Add claude-mem → memsearch migration walkthrough with migration script** (`1383049`)
 
@@ -124,46 +135,9 @@
 - `NEW` [memsearch in Depth: How a Conversation Becomes Memory Shared Across Agent Tools](ai/agents/memsearch-shared-agent-memory.en.md) — *AI / agents*
 - `UPD` [memsearch 深入拆解：一段对话是怎么变成跨工具共享记忆的](ai/agents/memsearch-shared-agent-memory.zh.md) — *AI / agents* · [📢 CSDN](https://blog.csdn.net/PhilZhou/article/details/172374814)
 
-**Add article: memsearch deep dive (shared agent memory across Claude Code, Codex, OpenClaw)** (`f3d81c9`)
+*另有 158 条更早的改动未列出（见下方完整目录）。*
 
-- `UPD` [AI Agent 记忆的 6 个层级：从 CLAUDE.md 到「统一大脑」](ai/agents/ai-agent-memory-6-levels.md) — *AI / agents*
-
-### 2026-12-09 — 1 篇
-
-**Kubernetes crash course: add architecture-at-a-glance diagram and walkthrough** (`953f12f`)
-
-- `UPD` [Crash course for kubernetes](devops/kubernetes/ckda/crash-course-for-kubernetes.md) — *DevOps / kubernetes*
-
-### 2026-12-02 — 4 篇
-
-**RxJS article: explain where this.destroy$ comes from; add takeUntilDestroyed** (`0437198`)
-
-- `UPD` [Reactive Programming with RxJS: Async as a Stream You Can Operate On](languages/javascript/reactive-programming.en.md) — *Languages / javascript*
-- `UPD` [RxJS 响应式编程：把异步当成一条可以操作的流](languages/javascript/reactive-programming.zh.md) — *Languages / javascript*
-
-**Add article: Swift Combine vs RxJS comparison; refresh LATEST.md** (`efce2cd`)
-
-- `NEW` [Swift Combine vs RxJS: One Idea, Two Runtimes](languages/paradigms/combine-vs-rxjs.en.md) — *Languages / paradigms* · [📢 CSDN](https://blog.csdn.net/PhilZhou/article/details/172126881)
-
-**Add article: how RxJS does reactive programming (Observables under the hood)** (`63382f3`)
-
-- `NEW` [How RxJS Does Reactive Programming: Observables Under the Hood](languages/javascript/rxjs-under-the-hood.en.md) — *Languages / javascript* · [📢 CSDN](https://blog.csdn.net/PhilZhou/article/details/172126875)
-
-### 2026-12-01 — 1 篇
-
-**Add article: Swift Combine framework (publishers, operators, gotchas, async/await bridging)** (`69523e1`)
-
-- `NEW` [Swift Combine: Publishers, Subscribers and Operators](mobile/ios/combine-framework.en.md) — *Mobile / ios* · [📢 CSDN](https://blog.csdn.net/PhilZhou/article/details/172320227)
-
-### 2026-11-24 — 1 篇
-
-**Add article: Claude Code best practices (original write-up crediting the official docs)** (`eb899bc`)
-
-- `NEW` [Best Practices for Claude Code: Guide the Model, Enforce in the Harness](ai/claude-code/claude-code-best-practices.en.md) — *AI / claude-code* · [📢 CSDN](https://blog.csdn.net/PhilZhou/article/details/171291736)
-
-*另有 150 条更早的改动未列出（见下方完整目录）。*
-
-## 全部文章 · 按加入时间 / All articles by date added（共 314 篇）
+## 全部文章 · 按加入时间 / All articles by date added（共 322 篇）
 
 回答「这篇是什么时候写的」。日期取自该文件**首次进入 git 历史**的提交
 （经 `--follow` 追踪重命名），因此仅被目录重组移动过的文件仍保留原始日期。
@@ -171,8 +145,16 @@
 
 ### 2027-01
 
+- `2027-01-02` · **devops** — [从一台物理机到 Kubernetes：DevOps 必懂的网络概念演进](devops/networking/networking-evolution-servers-to-kubernetes.zh.md)
+- `2027-01-02` · **devops** — [From One Server to Kubernetes: The Networking Concepts Every DevOps Engineer Needs](devops/networking/networking-evolution-servers-to-kubernetes.en.md)
 - `2027-01-02` · **devops** — [Kubernetes 金丝雀发布：从副本比例到按权重路由的流量切分机制](devops/kubernetes/release-strategies/canary-deployment.zh.md) · [📢 CSDN](https://blog.csdn.net/PhilZhou/article/details/173400409)
 - `2027-01-02` · **devops** — [Flux 管理 Helm 的三个资源：HelmRepository、HelmChart 与 HelmRelease 如何协作](devops/kubernetes/gitops/flux-helm-resources.zh.md) · [📢 CSDN](https://blog.csdn.net/PhilZhou/article/details/173400487)
+- `2027-01-02` · **ai** — [Claude Code 团队谈编程的未来：从「写代码」到「定义系统的性质」](ai/claude-code/claude-code-team-on-future-of-programming.zh.md)
+- `2027-01-02` · **ai** — [The Claude Code Team on the Future of Programming: From Writing Code to Specifying Properties](ai/claude-code/claude-code-team-on-future-of-programming.en.md)
+- `2027-01-02` · **ai** — [信任金字塔与「软件工厂」：Lauren Tan 谈如何让智能体写出能直接合并的代码](ai/agents/trust-pyramid-and-software-factory.zh.md)
+- `2027-01-02` · **ai** — [The Trust Pyramid and the "Software Factory": Lauren Tan on Getting Agent Code You Can Merge](ai/agents/trust-pyramid-and-software-factory.en.md)
+- `2027-01-02` · **ai** — [Agent Harness 与长期记忆：七层结构、文件还是数据库，以及 Mem0 的检索打分](ai/agents/agent-harness-and-long-term-memory.zh.md)
+- `2027-01-02` · **ai** — [Agent Harness and Long-Term Memory: Seven Layers, Files vs Databases, and How Mem0 Scores Retrieval](ai/agents/agent-harness-and-long-term-memory.en.md)
 - `2027-01-01` · **tools** — [在 VS Code 里用 PlantUML 和 Graphviz 画图：从一段文本到一张图的渲染链路](tools/vscode/plantuml-graphviz-in-vscode.zh.md) · [📢 CSDN](https://blog.csdn.net/PhilZhou/article/details/173367170)
 - `2027-01-01` · **cloud** — [AWS Load Balancer Controller 工作原理：一个 Ingress 如何变成一台 ALB](cloud/aws/eks/aws-load-balancer-controller.zh.md) · [📢 CSDN](https://blog.csdn.net/PhilZhou/article/details/173367057)
 
