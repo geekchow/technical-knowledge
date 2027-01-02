@@ -371,6 +371,20 @@
       "url": "https://blog.csdn.net/PhilZhou/article/details/173367170",
       "title": "在 VS Code 里用 PlantUML 和 Graphviz 画图：从一段文本到一张图的渲染链路",
       "published": "2027-01-01"
+    },
+    "canary-deployment.zh.md": {
+      "src": "devops/kubernetes/release-strategies/canary-deployment.zh.md",
+      "articleId": "173400409",
+      "url": "https://blog.csdn.net/PhilZhou/article/details/173400409",
+      "title": "Kubernetes 金丝雀发布：从副本比例到按权重路由的流量切分机制",
+      "published": "2027-01-02"
+    },
+    "flux-helm-resources.zh.md": {
+      "src": "devops/kubernetes/gitops/flux-helm-resources.zh.md",
+      "articleId": "173400487",
+      "url": "https://blog.csdn.net/PhilZhou/article/details/173400487",
+      "title": "Flux 管理 Helm 的三个资源：HelmRepository、HelmChart 与 HelmRelease 如何协作",
+      "published": "2027-01-02"
     }
   }
 }

@@ -194,14 +194,18 @@
       "summary": "Canary deployment",
       "title": "Kubernetes 金丝雀发布：从副本比例到按权重路由的流量切分机制",
       "articlePath": "devops/kubernetes/release-strategies/canary-deployment.zh.md",
-      "status": "To Do"
+      "status": "Done",
+      "articleId": "173400409",
+      "csdnUrl": "https://blog.csdn.net/PhilZhou/article/details/173400409"
     },
     "KAN-60": {
       "jiraId": "KAN-60",
       "summary": "Flux: HelmRepository, HelmChart, HelmRelease",
       "title": "Flux 管理 Helm 的三个资源：HelmRepository、HelmChart 与 HelmRelease 如何协作",
       "articlePath": "devops/kubernetes/gitops/flux-helm-resources.zh.md",
-      "status": "To Do"
+      "status": "Done",
+      "articleId": "173400487",
+      "csdnUrl": "https://blog.csdn.net/PhilZhou/article/details/173400487"
     }
   }
 }

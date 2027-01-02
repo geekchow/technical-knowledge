@@ -3,8 +3,8 @@
 [← 返回总索引](./README.md)
 
 > 本页由 `scripts/gen-latest.py` 生成，请勿手工编辑。
-> 生成时间：2027-01-02（HEAD `fc60419`）
-> 📢 = 已发布到 CSDN（共 74 篇），链接指向线上文章。
+> 生成时间：2027-01-02（HEAD `7e928a2`）
+> 📢 = 已发布到 CSDN（共 76 篇），链接指向线上文章。
 
 ## 最近改动 / Recently added or updated
 
@@ -13,8 +13,8 @@
 
 | 日期 | | 文档 | 分类 | CSDN |
 |---|---|---|---|---|
-| 2027-01-02 | `NEW` | [Flux 管理 Helm 的三个资源：HelmRepository、HelmChart 与 HelmRelease 如何协作](devops/kubernetes/gitops/flux-helm-resources.zh.md) | DevOps / kubernetes |  |
-| 2027-01-02 | `NEW` | [Kubernetes 金丝雀发布：从副本比例到按权重路由的流量切分机制](devops/kubernetes/release-strategies/canary-deployment.zh.md) | DevOps / kubernetes |  |
+| 2027-01-02 | `NEW` | [Flux 管理 Helm 的三个资源：HelmRepository、HelmChart 与 HelmRelease 如何协作](devops/kubernetes/gitops/flux-helm-resources.zh.md) | DevOps / kubernetes | [📢](https://blog.csdn.net/PhilZhou/article/details/173400487) |
+| 2027-01-02 | `NEW` | [Kubernetes 金丝雀发布：从副本比例到按权重路由的流量切分机制](devops/kubernetes/release-strategies/canary-deployment.zh.md) | DevOps / kubernetes | [📢](https://blog.csdn.net/PhilZhou/article/details/173400409) |
 | 2027-01-01 | `NEW` | [在 VS Code 里用 PlantUML 和 Graphviz 画图：从一段文本到一张图的渲染链路](tools/vscode/plantuml-graphviz-in-vscode.zh.md) | Tools / vscode | [📢](https://blog.csdn.net/PhilZhou/article/details/173367170) |
 | 2027-01-01 | `NEW` | [AWS Load Balancer Controller 工作原理：一个 Ingress 如何变成一台 ALB](cloud/aws/eks/aws-load-balancer-controller.zh.md) | Cloud / aws | [📢](https://blog.csdn.net/PhilZhou/article/details/173367057) |
 | 2026-12-31 | `NEW` | ["Harness, Loops and Graphs": What the Viral Agent-Architecture Post Says, and What's Worth Keeping](ai/agents/harness-loops-graphs-review.en.md) | AI / agents |  |
@@ -28,11 +28,11 @@
 
 **Add article: how Flux's HelmRepository, HelmChart and HelmRelease cooperate** (`fc60419`)
 
-- `NEW` [Flux 管理 Helm 的三个资源：HelmRepository、HelmChart 与 HelmRelease 如何协作](devops/kubernetes/gitops/flux-helm-resources.zh.md) — *DevOps / kubernetes*
+- `NEW` [Flux 管理 Helm 的三个资源：HelmRepository、HelmChart 与 HelmRelease 如何协作](devops/kubernetes/gitops/flux-helm-resources.zh.md) — *DevOps / kubernetes* · [📢 CSDN](https://blog.csdn.net/PhilZhou/article/details/173400487)
 
 **Add article: Kubernetes canary releases, from replica ratios to weighted routing** (`b324376`)
 
-- `NEW` [Kubernetes 金丝雀发布：从副本比例到按权重路由的流量切分机制](devops/kubernetes/release-strategies/canary-deployment.zh.md) — *DevOps / kubernetes*
+- `NEW` [Kubernetes 金丝雀发布：从副本比例到按权重路由的流量切分机制](devops/kubernetes/release-strategies/canary-deployment.zh.md) — *DevOps / kubernetes* · [📢 CSDN](https://blog.csdn.net/PhilZhou/article/details/173400409)
 
 ### 2027-01-01 — 2 篇
 
@@ -171,8 +171,8 @@
 
 ### 2027-01
 
-- `2027-01-02` · **devops** — [Kubernetes 金丝雀发布：从副本比例到按权重路由的流量切分机制](devops/kubernetes/release-strategies/canary-deployment.zh.md)
-- `2027-01-02` · **devops** — [Flux 管理 Helm 的三个资源：HelmRepository、HelmChart 与 HelmRelease 如何协作](devops/kubernetes/gitops/flux-helm-resources.zh.md)
+- `2027-01-02` · **devops** — [Kubernetes 金丝雀发布：从副本比例到按权重路由的流量切分机制](devops/kubernetes/release-strategies/canary-deployment.zh.md) · [📢 CSDN](https://blog.csdn.net/PhilZhou/article/details/173400409)
+- `2027-01-02` · **devops** — [Flux 管理 Helm 的三个资源：HelmRepository、HelmChart 与 HelmRelease 如何协作](devops/kubernetes/gitops/flux-helm-resources.zh.md) · [📢 CSDN](https://blog.csdn.net/PhilZhou/article/details/173400487)
 - `2027-01-01` · **tools** — [在 VS Code 里用 PlantUML 和 Graphviz 画图：从一段文本到一张图的渲染链路](tools/vscode/plantuml-graphviz-in-vscode.zh.md) · [📢 CSDN](https://blog.csdn.net/PhilZhou/article/details/173367170)
 - `2027-01-01` · **cloud** — [AWS Load Balancer Controller 工作原理：一个 Ingress 如何变成一台 ALB](cloud/aws/eks/aws-load-balancer-controller.zh.md) · [📢 CSDN](https://blog.csdn.net/PhilZhou/article/details/173367057)
 
