@@ -3,7 +3,7 @@
 [← 返回总索引](./README.md)
 
 > 本页由 `scripts/gen-latest.py` 生成，请勿手工编辑。
-> 生成时间：2027-01-01（HEAD `ed2b46d`）
+> 生成时间：2027-01-02（HEAD `fc60419`）
 > 📢 = 已发布到 CSDN（共 74 篇），链接指向线上文章。
 
 ## 最近改动 / Recently added or updated
@@ -13,6 +13,8 @@
 
 | 日期 | | 文档 | 分类 | CSDN |
 |---|---|---|---|---|
+| 2027-01-02 | `NEW` | [Flux 管理 Helm 的三个资源：HelmRepository、HelmChart 与 HelmRelease 如何协作](devops/kubernetes/gitops/flux-helm-resources.zh.md) | DevOps / kubernetes |  |
+| 2027-01-02 | `NEW` | [Kubernetes 金丝雀发布：从副本比例到按权重路由的流量切分机制](devops/kubernetes/release-strategies/canary-deployment.zh.md) | DevOps / kubernetes |  |
 | 2027-01-01 | `NEW` | [在 VS Code 里用 PlantUML 和 Graphviz 画图：从一段文本到一张图的渲染链路](tools/vscode/plantuml-graphviz-in-vscode.zh.md) | Tools / vscode | [📢](https://blog.csdn.net/PhilZhou/article/details/173367170) |
 | 2027-01-01 | `NEW` | [AWS Load Balancer Controller 工作原理：一个 Ingress 如何变成一台 ALB](cloud/aws/eks/aws-load-balancer-controller.zh.md) | Cloud / aws | [📢](https://blog.csdn.net/PhilZhou/article/details/173367057) |
 | 2026-12-31 | `NEW` | ["Harness, Loops and Graphs": What the Viral Agent-Architecture Post Says, and What's Worth Keeping](ai/agents/harness-loops-graphs-review.en.md) | AI / agents |  |
@@ -21,8 +23,16 @@
 | 2026-12-31 | `NEW` | [LightRAG 原理：用知识图谱和双层检索补上向量 RAG 的短板](ai/concepts/lightrag-graph-rag.zh.md) | AI / concepts | [📢](https://blog.csdn.net/PhilZhou/article/details/173330010) |
 | 2026-12-31 | `NEW` | [OpenTelemetry 原理：一条 Trace 如何从 SDK 穿过 Collector 到达后端](devops/observability/opentelemetry-mechanics.zh.md) | DevOps / observability | [📢](https://blog.csdn.net/PhilZhou/article/details/173329790) |
 | 2026-12-30 | `NEW` | [从 Prompt 到 Graph：Agent、Loop、Graph 的演进与设计原则](ai/claude-code/agent-loops-graphs.zh.md) | AI / claude-code |  |
-| 2026-12-30 | `NEW` | [AWS VPC DNS 解析：Route 53 Resolver 与多账号混合云 DNS 架构](cloud/aws/networking/route53-resolver.zh.md) | Cloud / aws | [📢](https://blog.csdn.net/PhilZhou/article/details/173280329) |
-| 2026-12-30 | `NEW` | [EKS 两层入口：用一个 ALB 汇聚流量到 ingress-nginx](devops/kubernetes/ingress/alb-to-ingress-nginx-fan-in.zh.md) | DevOps / kubernetes | [📢](https://blog.csdn.net/PhilZhou/article/details/173280226) |
+
+### 2027-01-02 — 2 篇
+
+**Add article: how Flux's HelmRepository, HelmChart and HelmRelease cooperate** (`fc60419`)
+
+- `NEW` [Flux 管理 Helm 的三个资源：HelmRepository、HelmChart 与 HelmRelease 如何协作](devops/kubernetes/gitops/flux-helm-resources.zh.md) — *DevOps / kubernetes*
+
+**Add article: Kubernetes canary releases, from replica ratios to weighted routing** (`b324376`)
+
+- `NEW` [Kubernetes 金丝雀发布：从副本比例到按权重路由的流量切分机制](devops/kubernetes/release-strategies/canary-deployment.zh.md) — *DevOps / kubernetes*
 
 ### 2027-01-01 — 2 篇
 
@@ -151,16 +161,9 @@
 
 - `NEW` [Best Practices for Claude Code: Guide the Model, Enforce in the Harness](ai/claude-code/claude-code-best-practices.en.md) — *AI / claude-code* · [📢 CSDN](https://blog.csdn.net/PhilZhou/article/details/171291736)
 
-### 2026-11-22 — 2 篇
+*另有 150 条更早的改动未列出（见下方完整目录）。*
 
-**Add Chinese version of the ALB 502 new-pods article; cross-link the bilingual pair** (`117dbd2`)
-
-- `UPD` [502s When New Pods Join an ALB Before They Can Serve](cloud/aws/eks/alb-502-new-pods-not-ready.en.md) — *Cloud / aws* · [📢 CSDN](https://blog.csdn.net/PhilZhou/article/details/171291128)
-- `NEW` [新 Pod 尚未就绪就被挂到 ALB 上导致 502](cloud/aws/eks/alb-502-new-pods-not-ready.zh.md) — *Cloud / aws* · [📢 CSDN](https://blog.csdn.net/PhilZhou/article/details/171224229)
-
-*另有 148 条更早的改动未列出（见下方完整目录）。*
-
-## 全部文章 · 按加入时间 / All articles by date added（共 312 篇）
+## 全部文章 · 按加入时间 / All articles by date added（共 314 篇）
 
 回答「这篇是什么时候写的」。日期取自该文件**首次进入 git 历史**的提交
 （经 `--follow` 追踪重命名），因此仅被目录重组移动过的文件仍保留原始日期。
@@ -168,6 +171,8 @@
 
 ### 2027-01
 
+- `2027-01-02` · **devops** — [Kubernetes 金丝雀发布：从副本比例到按权重路由的流量切分机制](devops/kubernetes/release-strategies/canary-deployment.zh.md)
+- `2027-01-02` · **devops** — [Flux 管理 Helm 的三个资源：HelmRepository、HelmChart 与 HelmRelease 如何协作](devops/kubernetes/gitops/flux-helm-resources.zh.md)
 - `2027-01-01` · **tools** — [在 VS Code 里用 PlantUML 和 Graphviz 画图：从一段文本到一张图的渲染链路](tools/vscode/plantuml-graphviz-in-vscode.zh.md) · [📢 CSDN](https://blog.csdn.net/PhilZhou/article/details/173367170)
 - `2027-01-01` · **cloud** — [AWS Load Balancer Controller 工作原理：一个 Ingress 如何变成一台 ALB](cloud/aws/eks/aws-load-balancer-controller.zh.md) · [📢 CSDN](https://blog.csdn.net/PhilZhou/article/details/173367057)
 
