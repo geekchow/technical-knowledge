@@ -12,7 +12,7 @@ article that references them.
 |---|---|
 | [AI](./ai/) | LLM fundamentals, Transformer & attention internals, inference, agent harness, Claude Code, prompting, agents, model routing — 98 articles |
 | [Cloud](./cloud/) | AWS services — EKS, networking, DynamoDB, Lambda, IAM/KMS, CloudHSM — 18 articles |
-| [DevOps](./devops/) | CI/CD, Jenkins, Kubernetes, DNS, Linux, shell, observability — 63 articles |
+| [DevOps](./devops/) | CI/CD, Jenkins, Kubernetes, DNS, Linux, shell, observability — 64 articles |
 | [Languages](./languages/) | Java, Python, JavaScript and programming paradigms — 38 articles |
 | [Mobile](./mobile/) | iOS and Android build, packaging, CloudKit and App Store review — 18 articles |
 | [Web](./web/) | Front-end frameworks and markup — 3 articles |
@@ -292,6 +292,10 @@ _CI/CD, Jenkins, Kubernetes, DNS, Linux, shell, observability_
 **Kubernetes › Experience**
 
 - [ssl protocol conflict](devops/kubernetes/experience/ssl-protocol-conflict.md)
+
+**Kubernetes › GitOps**
+
+- [Flux 管理 Helm 的三个资源：HelmRepository、HelmChart 与 HelmRelease 如何协作](devops/kubernetes/gitops/flux-helm-resources.zh.md)
 
 **Kubernetes › Ingress**
 

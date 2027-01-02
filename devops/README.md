@@ -66,6 +66,10 @@ CI/CD, Jenkins, Kubernetes, DNS, Linux, shell, observability.
 
 - [ssl protocol conflict](kubernetes/experience/ssl-protocol-conflict.md)
 
+**Kubernetes › GitOps**
+
+- [Flux 管理 Helm 的三个资源：HelmRepository、HelmChart 与 HelmRelease 如何协作](kubernetes/gitops/flux-helm-resources.zh.md)
+
 **Kubernetes › Ingress**
 
 - [EKS 两层入口：用一个 ALB 汇聚流量到 ingress-nginx](kubernetes/ingress/alb-to-ingress-nginx-fan-in.zh.md)
