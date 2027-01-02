@@ -188,6 +188,13 @@
       "status": "Done",
       "articleId": "173367170",
       "csdnUrl": "https://blog.csdn.net/PhilZhou/article/details/173367170"
+    },
+    "KAN-125": {
+      "jiraId": "KAN-125",
+      "summary": "Canary deployment",
+      "title": "Kubernetes 金丝雀发布：从副本比例到按权重路由的流量切分机制",
+      "articlePath": "devops/kubernetes/release-strategies/canary-deployment.zh.md",
+      "status": "To Do"
     }
   }
 }

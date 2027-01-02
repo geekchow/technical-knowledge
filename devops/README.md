@@ -73,6 +73,7 @@ CI/CD, Jenkins, Kubernetes, DNS, Linux, shell, observability.
 **Kubernetes › Release Strategies**
 
 - [Kubernetes 蓝绿部署：一次 Service 选择器切换背后的流量机制](kubernetes/release-strategies/blue-green-deployment.zh.md)
+- [Kubernetes 金丝雀发布：从副本比例到按权重路由的流量切分机制](kubernetes/release-strategies/canary-deployment.zh.md)
 
 **Linux**
 
